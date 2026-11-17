@@ -1,0 +1,29 @@
+{
+  "generated_at_utc": "2026-11-15T23:20:37.344429+00:00",
+  "scope": "Descriptive sensitivity comparison of Reed raw-count HOX detectability with and without the published >=600-UMI QC exclusion mask. The source H5AD is unchanged; this is not differential-expression testing.",
+  "inputs": {
+    "baseline_csv": "hox_donor_detectability.csv",
+    "filtered_csv": "hox_donor_detectability_reed_qc_excluded.csv",
+    "qc_mask": "reed_qc_exclusion_mask.csv"
+  },
+  "reed_reference": {
+    "cells_before": 325777,
+    "cells_excluded_by_mask": 51,
+    "cells_after": 325726,
+    "donors_before": 22,
+    "donors_after": 22,
+    "affected_population_counts_csv": "reed_qc_population_before_after.csv"
+  },
+  "detectability_sensitivity": {
+    "reed_population_gene_rows_compared": 135,
+    "rows_with_changed_positive_cell_counts": 2,
+    "maximum_absolute_change_in_positive_cells": 1,
+    "rows_with_changed_donor_detection_at_1_positive_cell": 0,
+    "rows_with_changed_donor_detection_at_10_positive_cells": 0
+  },
+  "outputs": {
+    "comparison_csv": "hox_donor_detectability_qc_sensitivity.csv",
+    "population_before_after_csv": "reed_qc_population_before_after.csv"
+  },
+  "interpretation_note": "Differences, if any, reflect removing the cells flagged by the published raw-count threshold from the Reed reduction-mammoplasty reference. They are a sensitivity result, not evidence that the original annotation or biological conclusions are incorrect."
+}

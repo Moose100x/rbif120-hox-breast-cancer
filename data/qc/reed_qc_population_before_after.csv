@@ -1,0 +1,16 @@
+candidate_lineage,population,analysis_role,cell_count_before,cell_count_after,donors_before,donors_after,cells_excluded
+epithelial,basal_myoepithelial,reference_subtype,14808,14805,22,22,3
+epithelial,epithelial_all,reference,152871,152865,22,22,6
+epithelial,luminal_adaptive_secretory_precursor,reference_subtype,87037,87037,22,22,0
+epithelial,luminal_epithelial,reference_subtype,3237,3236,22,22,1
+epithelial,luminal_hormone_sensing,reference_subtype,46177,46175,22,22,2
+epithelial,other_mammary_epithelial,reference_subtype,1612,1612,22,22,0
+fibroblast_stromal,homeostatic_fibroblast,reference,67127,67106,22,22,21
+immune,B_cells,exploratory,1347,1347,18,18,0
+immune,T_cells,exploratory,4167,4167,21,21,0
+immune,myeloid,exploratory,1267,1267,22,22,0
+immune,plasma_cells,exploratory,178,178,9,9,0
+lymphatic_endothelial,lymphatic_endothelial,exploratory,4442,4440,20,20,2
+perivascular_mural,mural,exploratory,937,936,21,21,1
+perivascular_mural,perivascular,reference,39334,39327,22,22,7
+vascular_endothelial,vascular_endothelial,reference,52963,52952,22,22,11

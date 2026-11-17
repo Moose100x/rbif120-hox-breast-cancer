@@ -1,0 +1,672 @@
+{
+  "generated_at_utc": "2026-11-07T02:42:09.843541+00:00",
+  "scope": "Metadata screen of Reed reduction-mammoplasty donors only. No observations were filtered from source files and no expression values were analyzed.",
+  "software": {
+    "anndata": "0.13.4",
+    "scanpy": "1.12.5"
+  },
+  "source": {
+    "file": "HBCA_Global.h5ad",
+    "matrix_shape_cells_by_features": [
+      803283,
+      33604
+    ],
+    "normalization": "Scanpy 1.8.2 lognorm"
+  },
+  "candidate_reference_group": {
+    "selection": "condition == 'reduction_mammoplasty'",
+    "cell_count": 325777,
+    "donor_count": 22,
+    "expected_paper_donor_count": 22,
+    "donor_count_matches_paper": true,
+    "risk_status": [
+      "AR"
+    ],
+    "brca_status": [
+      "assume_WT"
+    ],
+    "cells_by_sample_type_coarse": {
+      "Epithelial enriched": 96429,
+      "Epithelial enriched - LASP-sorted": 73040,
+      "Stroma enriched": 156308
+    },
+    "cells_by_cell_type": {
+      "CD4-positive helper T cell": 470,
+      "CD8-positive, alpha-beta memory T cell": 2319,
+      "Tc1 cell": 351,
+      "basal-myoepithelial cell of mammary gland": 14808,
+      "blood vessel endothelial cell": 52963,
+      "class switched memory B cell": 684,
+      "dendritic cell": 80,
+      "effector memory CD8-positive, alpha-beta T cell": 336,
+      "endothelial cell of lymphatic vessel": 4442,
+      "fibroblast of mammary gland": 67127,
+      "innate lymphoid cell": 66,
+      "leukocyte": 1012,
+      "luminal adaptive secretory precursor cell of mammary gland": 87037,
+      "luminal epithelial cell of mammary gland": 3237,
+      "luminal hormone-sensing cell of mammary gland": 46177,
+      "macrophage": 1187,
+      "mammary gland epithelial cell": 1612,
+      "mature NK T cell": 120,
+      "mural cell": 937,
+      "naive B cell": 421,
+      "naive thymus-derived CD4-positive, alpha-beta T cell": 571,
+      "natural killer cell": 66,
+      "perivascular cell": 39334,
+      "plasma cell": 178,
+      "unswitched memory B cell": 242
+    },
+    "donors_represented_per_cell_type": {
+      "CD4-positive helper T cell": 20,
+      "CD8-positive, alpha-beta memory T cell": 20,
+      "Tc1 cell": 17,
+      "basal-myoepithelial cell of mammary gland": 22,
+      "blood vessel endothelial cell": 22,
+      "class switched memory B cell": 15,
+      "dendritic cell": 18,
+      "effector memory CD8-positive, alpha-beta T cell": 17,
+      "endothelial cell of lymphatic vessel": 20,
+      "fibroblast of mammary gland": 22,
+      "innate lymphoid cell": 6,
+      "leukocyte": 21,
+      "luminal adaptive secretory precursor cell of mammary gland": 22,
+      "luminal epithelial cell of mammary gland": 22,
+      "luminal hormone-sensing cell of mammary gland": 22,
+      "macrophage": 22,
+      "mammary gland epithelial cell": 22,
+      "mature NK T cell": 15,
+      "mural cell": 21,
+      "naive B cell": 17,
+      "naive thymus-derived CD4-positive, alpha-beta T cell": 16,
+      "natural killer cell": 18,
+      "perivascular cell": 22,
+      "plasma cell": 9,
+      "unswitched memory B cell": 16
+    },
+    "donor_cell_count_range": {
+      "min": 4127,
+      "median": 13272.0,
+      "max": 27831,
+      "per_donor": [
+        {
+          "donor_id": "HBCA_Donor_1",
+          "cell_count": 13496,
+          "age": 52.0,
+          "parity": "3",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 5001,
+            "Epithelial enriched - LASP-sorted": 2129,
+            "Stroma enriched": 6366
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_2",
+          "cell_count": 17395,
+          "age": 33.0,
+          "parity": "unknown",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 6789,
+            "Epithelial enriched - LASP-sorted": 2342,
+            "Stroma enriched": 8264
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_3",
+          "cell_count": 13348,
+          "age": 21.0,
+          "parity": "unknown",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 2389,
+            "Epithelial enriched - LASP-sorted": 8126,
+            "Stroma enriched": 2833
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_4",
+          "cell_count": 8067,
+          "age": 25.0,
+          "parity": "0",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 2487,
+            "Epithelial enriched - LASP-sorted": 1802,
+            "Stroma enriched": 3778
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_5",
+          "cell_count": 12306,
+          "age": 19.0,
+          "parity": "unknown",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 784,
+            "Epithelial enriched - LASP-sorted": 3349,
+            "Stroma enriched": 8173
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_6",
+          "cell_count": 19464,
+          "age": 31.0,
+          "parity": "2",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 7590,
+            "Epithelial enriched - LASP-sorted": 5486,
+            "Stroma enriched": 6388
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_7",
+          "cell_count": 11773,
+          "age": 55.0,
+          "parity": "2",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 1615,
+            "Epithelial enriched - LASP-sorted": 1456,
+            "Stroma enriched": 8702
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_8",
+          "cell_count": 27831,
+          "age": 65.0,
+          "parity": "2",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 5797,
+            "Epithelial enriched - LASP-sorted": 6559,
+            "Stroma enriched": 15475
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_9",
+          "cell_count": 21794,
+          "age": 57.0,
+          "parity": "1",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 1777,
+            "Epithelial enriched - LASP-sorted": 9052,
+            "Stroma enriched": 10965
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_10",
+          "cell_count": 14638,
+          "age": 20.0,
+          "parity": "0",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 958,
+            "Epithelial enriched - LASP-sorted": 4037,
+            "Stroma enriched": 9643
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_11",
+          "cell_count": 10859,
+          "age": 24.0,
+          "parity": "0",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 2051,
+            "Epithelial enriched - LASP-sorted": 281,
+            "Stroma enriched": 8527
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_12",
+          "cell_count": 14622,
+          "age": 23.0,
+          "parity": "0",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 3767,
+            "Epithelial enriched - LASP-sorted": 3991,
+            "Stroma enriched": 6864
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_13",
+          "cell_count": 11222,
+          "age": 48.0,
+          "parity": "2",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 4350,
+            "Epithelial enriched - LASP-sorted": 0,
+            "Stroma enriched": 6872
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_14",
+          "cell_count": 27696,
+          "age": 48.0,
+          "parity": "3",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 10491,
+            "Epithelial enriched - LASP-sorted": 5859,
+            "Stroma enriched": 11346
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_15",
+          "cell_count": 13275,
+          "age": 58.0,
+          "parity": "2",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 3849,
+            "Epithelial enriched - LASP-sorted": 0,
+            "Stroma enriched": 9426
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_16",
+          "cell_count": 12247,
+          "age": 40.0,
+          "parity": "0",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 7363,
+            "Epithelial enriched - LASP-sorted": 2164,
+            "Stroma enriched": 2720
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_17",
+          "cell_count": 12195,
+          "age": 40.0,
+          "parity": "1",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 3374,
+            "Epithelial enriched - LASP-sorted": 4586,
+            "Stroma enriched": 4235
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_18",
+          "cell_count": 26835,
+          "age": 29.0,
+          "parity": "1",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 13949,
+            "Epithelial enriched - LASP-sorted": 5208,
+            "Stroma enriched": 7678
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_19",
+          "cell_count": 8279,
+          "age": 24.0,
+          "parity": "0",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 3163,
+            "Epithelial enriched - LASP-sorted": 0,
+            "Stroma enriched": 5116
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_20",
+          "cell_count": 13269,
+          "age": 41.0,
+          "parity": "4",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 885,
+            "Epithelial enriched - LASP-sorted": 5630,
+            "Stroma enriched": 6754
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_21",
+          "cell_count": 11039,
+          "age": 55.0,
+          "parity": "2",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 5116,
+            "Epithelial enriched - LASP-sorted": 0,
+            "Stroma enriched": 5923
+          }
+        },
+        {
+          "donor_id": "HBCA_Donor_22",
+          "cell_count": 4127,
+          "age": 25.0,
+          "parity": "0",
+          "risk_status": "AR",
+          "brca_status": "assume_WT",
+          "sample_type_coarse": {
+            "Epithelial enriched": 2884,
+            "Epithelial enriched - LASP-sorted": 983,
+            "Stroma enriched": 260
+          }
+        }
+      ]
+    },
+    "donor_covariate_distributions": {
+      "age": {
+        "19.0": 12306,
+        "20.0": 14638,
+        "21.0": 13348,
+        "23.0": 14622,
+        "24.0": 19138,
+        "25.0": 12194,
+        "29.0": 26835,
+        "31.0": 19464,
+        "33.0": 17395,
+        "40.0": 24442,
+        "41.0": 13269,
+        "48.0": 38918,
+        "52.0": 13496,
+        "55.0": 22812,
+        "57.0": 21794,
+        "58.0": 13275,
+        "65.0": 27831
+      },
+      "parity": {
+        "0": 72839,
+        "1": 60824,
+        "2": 94604,
+        "3": 41192,
+        "4": 13269,
+        "unknown": 43049
+      }
+    },
+    "missing_metadata_counts": {
+      "donor_id": 0,
+      "donor_age": 0,
+      "parity": 0,
+      "risk_status": 0,
+      "brca_status": 0,
+      "sample_type_coarse": 0,
+      "cell_type": 0,
+      "n_counts": 0,
+      "n_genes": 0,
+      "percent_mito": 0
+    },
+    "supplied_qc_metric_summaries": {
+      "n_counts": {
+        "n": 325777,
+        "min": 600.0,
+        "p01": 784.0,
+        "p05": 1367.0,
+        "p25": 3371.0,
+        "median": 6078.0,
+        "p75": 11264.0,
+        "p95": 21476.20000000001,
+        "p99": 32685.23999999999,
+        "max": 170088.0
+      },
+      "n_genes": {
+        "n": 325777,
+        "min": 258.0,
+        "p01": 497.0,
+        "p05": 736.0,
+        "p25": 1290.0,
+        "median": 1923.0,
+        "p75": 2813.0,
+        "p95": 4120.0,
+        "p99": 5232.239999999991,
+        "max": 10078.0
+      },
+      "percent_mito_fraction": {
+        "n": 325777,
+        "min": 0.0,
+        "p01": 0.0011560693383216858,
+        "p05": 0.003901001252233983,
+        "p25": 0.010697911493480206,
+        "median": 0.01823553442955017,
+        "p75": 0.02932119369506836,
+        "p95": 0.05263157933950424,
+        "p99": 0.07568053305149074,
+        "max": 0.13312257826328278
+      }
+    },
+    "cell_type_donor_coverage": {
+      "CD4-positive helper T cell": {
+        "donors_with_cells": 20,
+        "total_donors": 22,
+        "cell_count": 470
+      },
+      "CD8-positive, alpha-beta memory T cell": {
+        "donors_with_cells": 20,
+        "total_donors": 22,
+        "cell_count": 2319
+      },
+      "Tc1 cell": {
+        "donors_with_cells": 17,
+        "total_donors": 22,
+        "cell_count": 351
+      },
+      "basal-myoepithelial cell of mammary gland": {
+        "donors_with_cells": 22,
+        "total_donors": 22,
+        "cell_count": 14808
+      },
+      "blood vessel endothelial cell": {
+        "donors_with_cells": 22,
+        "total_donors": 22,
+        "cell_count": 52963
+      },
+      "class switched memory B cell": {
+        "donors_with_cells": 15,
+        "total_donors": 22,
+        "cell_count": 684
+      },
+      "dendritic cell": {
+        "donors_with_cells": 18,
+        "total_donors": 22,
+        "cell_count": 80
+      },
+      "effector memory CD8-positive, alpha-beta T cell": {
+        "donors_with_cells": 17,
+        "total_donors": 22,
+        "cell_count": 336
+      },
+      "endothelial cell of lymphatic vessel": {
+        "donors_with_cells": 20,
+        "total_donors": 22,
+        "cell_count": 4442
+      },
+      "fibroblast of mammary gland": {
+        "donors_with_cells": 22,
+        "total_donors": 22,
+        "cell_count": 67127
+      },
+      "innate lymphoid cell": {
+        "donors_with_cells": 6,
+        "total_donors": 22,
+        "cell_count": 66
+      },
+      "leukocyte": {
+        "donors_with_cells": 21,
+        "total_donors": 22,
+        "cell_count": 1012
+      },
+      "luminal adaptive secretory precursor cell of mammary gland": {
+        "donors_with_cells": 22,
+        "total_donors": 22,
+        "cell_count": 87037
+      },
+      "luminal epithelial cell of mammary gland": {
+        "donors_with_cells": 22,
+        "total_donors": 22,
+        "cell_count": 3237
+      },
+      "luminal hormone-sensing cell of mammary gland": {
+        "donors_with_cells": 22,
+        "total_donors": 22,
+        "cell_count": 46177
+      },
+      "macrophage": {
+        "donors_with_cells": 22,
+        "total_donors": 22,
+        "cell_count": 1187
+      },
+      "mammary gland epithelial cell": {
+        "donors_with_cells": 22,
+        "total_donors": 22,
+        "cell_count": 1612
+      },
+      "mature NK T cell": {
+        "donors_with_cells": 15,
+        "total_donors": 22,
+        "cell_count": 120
+      },
+      "mural cell": {
+        "donors_with_cells": 21,
+        "total_donors": 22,
+        "cell_count": 937
+      },
+      "naive B cell": {
+        "donors_with_cells": 17,
+        "total_donors": 22,
+        "cell_count": 421
+      },
+      "naive thymus-derived CD4-positive, alpha-beta T cell": {
+        "donors_with_cells": 16,
+        "total_donors": 22,
+        "cell_count": 571
+      },
+      "natural killer cell": {
+        "donors_with_cells": 18,
+        "total_donors": 22,
+        "cell_count": 66
+      },
+      "perivascular cell": {
+        "donors_with_cells": 22,
+        "total_donors": 22,
+        "cell_count": 39334
+      },
+      "plasma cell": {
+        "donors_with_cells": 9,
+        "total_donors": 22,
+        "cell_count": 178
+      },
+      "unswitched memory B cell": {
+        "donors_with_cells": 16,
+        "total_donors": 22,
+        "cell_count": 242
+      }
+    }
+  },
+  "candidate_cross_study_cell_type_mapping": {
+    "epithelial": {
+      "wu": [
+        "Cancer Epithelial",
+        "Normal Epithelial"
+      ],
+      "reed": [
+        "luminal adaptive secretory precursor cell of mammary gland",
+        "luminal hormone-sensing cell of mammary gland",
+        "basal-myoepithelial cell of mammary gland",
+        "luminal epithelial cell of mammary gland",
+        "mammary gland epithelial cell"
+      ],
+      "caveat": "Broad lineage correspondence only; tumor and homeostatic epithelial states are not one-to-one cell-state matches."
+    },
+    "fibroblast_stromal": {
+      "wu": [
+        "CAFs"
+      ],
+      "reed": [
+        "fibroblast of mammary gland"
+      ],
+      "caveat": "Related lineages, but cancer-associated fibroblasts and homeostatic fibroblasts are biologically distinct contexts."
+    },
+    "vascular_endothelial": {
+      "wu": [
+        "Endothelial"
+      ],
+      "reed": [
+        "blood vessel endothelial cell"
+      ],
+      "caveat": "Broad vascular endothelial match; inspect subtype annotations before aggregating."
+    },
+    "lymphatic_endothelial": {
+      "wu": [
+        "Endothelial"
+      ],
+      "reed": [
+        "endothelial cell of lymphatic vessel"
+      ],
+      "caveat": "Keep lymphatic endothelium separate when possible."
+    },
+    "mural_perivascular": {
+      "wu": [
+        "PVL"
+      ],
+      "reed": [
+        "perivascular cell",
+        "mural cell"
+      ],
+      "caveat": "Keep perivascular and mural labels separate initially."
+    },
+    "immune_exploratory": {
+      "wu": [
+        "T-cells",
+        "B-cells",
+        "Myeloid",
+        "Plasmablasts"
+      ],
+      "reed": [
+        "CD4-positive helper T cell",
+        "CD8-positive, alpha-beta memory T cell",
+        "Tc1 cell",
+        "macrophage",
+        "dendritic cell",
+        "naive B cell",
+        "class switched memory B cell",
+        "unswitched memory B cell",
+        "plasma cell",
+        "natural killer cell",
+        "mature NK T cell",
+        "innate lymphoid cell",
+        "leukocyte"
+      ],
+      "caveat": "Exploratory; harmonize finer immune lineages rather than broad pooling."
+    }
+  },
+  "caveats": [
+    "Reduction mammoplasty is an operation/sample source, not a guarantee that every biological covariate is matched to Wu.",
+    "The Reed subset includes epithelial-enriched, stroma-enriched, and LASP-sorted captures; observed cell proportions reflect capture design and must not be interpreted as tissue abundance.",
+    "Cell counts vary across donors. Use donors as replicates and inspect per-donor cell-type availability before pseudobulk tests.",
+    "Broad cell-lineage mappings are candidate comparisons only; they are not exact malignant-to-homeostatic state matches.",
+    "No adipocyte annotation is present in the listed Reed cell types, so an adipocyte-level cross-study comparison is not currently supported by this processed object.",
+    "The Reed study and Wu study are independent cohorts. Study and disease status are confounded, so avoid interpreting batch-corrected embedding differences as causal cancer effects."
+  ]
+}

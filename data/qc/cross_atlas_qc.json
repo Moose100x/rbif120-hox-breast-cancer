@@ -1,0 +1,214 @@
+{
+  "generated_at_utc": "2026-11-15T23:25:16.974465+00:00",
+  "scope": "Recomputed cell-level QC summaries from Wu count data and Reed raw counts in chunks, compared against supplied QC metadata, and validated reproducible hard cutoffs from each study's published QC methods. No cells were filtered, normalized, integrated, or written as modified expression matrices.",
+  "software": {
+    "scanpy": "1.12.5",
+    "anndata": "0.13.4"
+  },
+  "wu": {
+    "matrix_shape_cells_by_genes": [
+      100064,
+      29733
+    ],
+    "gene_symbol_count": 29733,
+    "unique_gene_symbol_count": 29733,
+    "unique_cell_barcode_count": 100064,
+    "donor_count": 26,
+    "cells_by_subtype": {
+      "ER+": 38241,
+      "HER2+": 19311,
+      "TNBC": 42512
+    },
+    "cells_by_major_cell_type": {
+      "B-cells": 3206,
+      "CAFs": 6573,
+      "Cancer Epithelial": 24489,
+      "Endothelial": 7605,
+      "Myeloid": 9675,
+      "Normal Epithelial": 4355,
+      "PVL": 5423,
+      "Plasmablasts": 3524,
+      "T-cells": 35214
+    },
+    "qc_metric_comparison": {
+      "nCount_RNA": {
+        "max_absolute_difference": 0.0,
+        "median_absolute_difference": 0.0,
+        "cells_differing_by_more_than_0_01": 0
+      },
+      "nFeature_RNA": {
+        "max_absolute_difference": 0.0,
+        "median_absolute_difference": 0.0,
+        "cells_differing_by_more_than_0_01": 0
+      },
+      "percent.mito": {
+        "max_absolute_difference": 4.973799150320701e-14,
+        "median_absolute_difference": 2.6645352591003757e-15,
+        "cells_differing_by_more_than_0_01": 0
+      }
+    },
+    "published_qc_validation": {
+      "source": "https://doi.org/10.1038/s41588-021-00911-1",
+      "criteria": {
+        "nFeature_RNA": "> 200",
+        "nCount_RNA": "> 250",
+        "percent.mito": "< 20 percent"
+      },
+      "evaluated_against": "Supplied cell metadata; supplied metrics reproduce from the downloaded count matrix.",
+      "cells_before": 100064,
+      "cells_passing_all_hard_cutoffs": 100064,
+      "cells_failing_any_hard_cutoff": 0,
+      "failure_counts_by_criterion": {
+        "nFeature_RNA": 0,
+        "nCount_RNA": 0,
+        "percent.mito": 0
+      },
+      "filter_applied_by_this_script": false
+    }
+  },
+  "reed": {
+    "matrix_shape_cells_by_genes": [
+      803283,
+      33604
+    ],
+    "unique_donor_count": 55,
+    "cell_type_count": 25,
+    "top_cell_types": {
+      "luminal adaptive secretory precursor cell of mammary gland": 186627,
+      "fibroblast of mammary gland": 180132,
+      "blood vessel endothelial cell": 133608,
+      "luminal hormone-sensing cell of mammary gland": 124423,
+      "perivascular cell": 90247,
+      "basal-myoepithelial cell of mammary gland": 32355,
+      "endothelial cell of lymphatic vessel": 14084,
+      "CD8-positive, alpha-beta memory T cell": 9426,
+      "luminal epithelial cell of mammary gland": 8525,
+      "mammary gland epithelial cell": 3420,
+      "leukocyte": 3339,
+      "Tc1 cell": 2984,
+      "macrophage": 2548,
+      "mural cell": 2303,
+      "naive thymus-derived CD4-positive, alpha-beta T cell": 1914
+    },
+    "risk_status_counts": {
+      "AR": 325777,
+      "HR-BR2": 188986,
+      "HR-BR1": 153323,
+      "HR-unk": 84098,
+      "HR-other": 51099
+    },
+    "normalization": "Scanpy 1.8.2 lognorm",
+    "raw_matrix_is_count_like_sample": true,
+    "gene_symbol_count": 33604,
+    "unique_gene_symbol_count": 33604,
+    "shared_gene_symbol_count": 19980,
+    "shared_gene_symbol_examples": [
+      "A1BG",
+      "A1BG-AS1",
+      "A1CF",
+      "A2M",
+      "A2M-AS1",
+      "A2ML1",
+      "A2ML1-AS1",
+      "A2ML1-AS2",
+      "A3GALT2",
+      "A4GALT",
+      "A4GNT",
+      "AAAS",
+      "AACS",
+      "AADAC",
+      "AADACL2",
+      "AADACL2-AS1",
+      "AADAT",
+      "AAGAB",
+      "AAK1",
+      "AAMDC"
+    ],
+    "hox_gene_presence": {
+      "HOXB7": true,
+      "HOXB9": true,
+      "HOXB13": true,
+      "HOXD3": true,
+      "HOXA5": true,
+      "HOXA9": true,
+      "HOXC6": true,
+      "HOXD10": true,
+      "HOXC9": true
+    },
+    "qc_metric_comparison": {
+      "n_counts": {
+        "max_absolute_difference": 1560.0,
+        "median_absolute_difference": 14.0,
+        "cells_differing_by_more_than_0_01": 797126
+      },
+      "n_genes": {
+        "max_absolute_difference": 57.0,
+        "median_absolute_difference": 5.0,
+        "cells_differing_by_more_than_0_01": 797126
+      },
+      "percent_mito": {
+        "max_absolute_difference": 0.012451679364241311,
+        "median_absolute_difference": 4.0742564172559226e-05,
+        "cells_differing_by_more_than_0_01": 4
+      }
+    },
+    "published_qc_validation": {
+      "source": "https://doi.org/10.1038/s41588-024-01688-9",
+      "criteria": {
+        "n_counts": ">= 600 UMIs",
+        "percent_mito": "<= 0.15 fraction (15%)",
+        "sample_level_outliers": "The paper also describes sample-specific MAD-based outlier removal; it cannot be fully reproduced from this already-filtered release alone."
+      },
+      "release_is_published_post_qc_object": true,
+      "cells_in_release": 803283,
+      "donors_before_raw_count_mask": 55,
+      "donors_after_raw_count_mask": 55,
+      "stored_metadata": {
+        "cells_passing_reproducible_hard_cutoffs": 803283,
+        "cells_failing_reproducible_hard_cutoffs": 0
+      },
+      "recomputed_from_raw_matrix": {
+        "cells_passing_reproducible_hard_cutoffs": 803117,
+        "cells_failing_reproducible_hard_cutoffs": 166,
+        "cells_below_600_umi": 166,
+        "cells_above_15_percent_mito": 0
+      },
+      "reduction_mammoplasty_reference": {
+        "cells_before_mask": 325777,
+        "flagged_cells": 51,
+        "cells_after_mask": 325726,
+        "donors_before_mask": 22,
+        "donors_after_mask": 22
+      },
+      "stored_vs_raw_hard_cutoff_classification_disagreements": 166,
+      "filter_applied_by_this_script": false,
+      "interpretation": "The stored metadata and the released raw matrix disagree on the 600-UMI threshold for some cells. Preserve the source object and do not silently filter these cells until the metric provenance is resolved."
+    },
+    "flagged_cell_manifest": "reed_qc_exclusion_mask.csv",
+    "qc_metadata_summaries": {
+      "n_counts": {
+        "count": 803283,
+        "min": 540.0,
+        "median": 5913.0,
+        "max": 169317.0
+      },
+      "n_genes": {
+        "count": 803283,
+        "min": 257.0,
+        "median": 1873.0,
+        "max": 10035.0
+      },
+      "percent_mito_fraction": {
+        "count": 803283,
+        "min": 0.0,
+        "median": 0.018856259659969087,
+        "max": 0.13703923900118906
+      }
+    }
+  },
+  "integration_readiness": {
+    "shared_gene_symbols": 19980,
+    "shared_gene_fraction_of_wu": 0.672,
+    "note": "Wu uses gene symbols while Reed uses Ensembl feature IDs with gene_name annotations. Compare on unique shared gene symbols. The cohorts are independent; retain study/donor labels and avoid interpreting study-confounded batch correction as a causal cancer effect."
+  }
+}

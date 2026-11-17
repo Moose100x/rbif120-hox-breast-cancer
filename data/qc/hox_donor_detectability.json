@@ -1,0 +1,265 @@
+{
+  "generated_at_utc": "2026-11-15T23:16:21.316310+00:00",
+  "scope": "Descriptive raw-count HOX detectability and donor-coverage screen. A donor is called detectable when at least one selected cell has a raw count > 0; a >=10-positive-cell sensitivity threshold is also reported. An optional Reed-only exclusion manifest defines a sensitivity analysis and does not modify source matrices. No cells were normalized, statistically tested, or integrated.",
+  "software": {
+    "anndata": "0.13.4",
+    "scanpy": "1.12.5"
+  },
+  "definitions": {
+    "reed_reference_condition": "reduction_mammoplasty",
+    "reed_qc_exclusion_manifest": null,
+    "genes": [
+      "HOXB7",
+      "HOXB9",
+      "HOXB13",
+      "HOXD3",
+      "HOXA5",
+      "HOXA9",
+      "HOXC6",
+      "HOXD10",
+      "HOXC9"
+    ],
+    "detection_thresholds_positive_cells_per_donor": [
+      1,
+      10
+    ],
+    "wu_groups": {
+      "malignant_epithelial": {
+        "lineage": "epithelial",
+        "role": "primary_discovery",
+        "column": "celltype_major",
+        "labels": [
+          "Cancer Epithelial"
+        ]
+      },
+      "annotated_normal_epithelial": {
+        "lineage": "epithelial",
+        "role": "within_wu_context",
+        "column": "celltype_major",
+        "labels": [
+          "Normal Epithelial"
+        ]
+      },
+      "cancer_associated_fibroblast": {
+        "lineage": "fibroblast_stromal",
+        "role": "core_candidate",
+        "column": "celltype_major",
+        "labels": [
+          "CAFs"
+        ]
+      },
+      "vascular_endothelial": {
+        "lineage": "vascular_endothelial",
+        "role": "core_candidate",
+        "column": "celltype_major",
+        "labels": [
+          "Endothelial"
+        ]
+      },
+      "perivascular_like": {
+        "lineage": "perivascular_mural",
+        "role": "core_candidate",
+        "column": "celltype_major",
+        "labels": [
+          "PVL"
+        ]
+      },
+      "lymphatic_endothelial": {
+        "lineage": "lymphatic_endothelial",
+        "role": "exploratory",
+        "column": "celltype_minor",
+        "labels": [
+          "Endothelial Lymphatic LYVE1"
+        ]
+      },
+      "T_cells": {
+        "lineage": "immune",
+        "role": "exploratory",
+        "column": "celltype_major",
+        "labels": [
+          "T-cells"
+        ]
+      },
+      "B_cells": {
+        "lineage": "immune",
+        "role": "exploratory",
+        "column": "celltype_major",
+        "labels": [
+          "B-cells"
+        ]
+      },
+      "myeloid": {
+        "lineage": "immune",
+        "role": "exploratory",
+        "column": "celltype_major",
+        "labels": [
+          "Myeloid"
+        ]
+      },
+      "plasmablasts": {
+        "lineage": "immune",
+        "role": "exploratory",
+        "column": "celltype_major",
+        "labels": [
+          "Plasmablasts"
+        ]
+      }
+    },
+    "reed_groups": {
+      "epithelial_all": {
+        "lineage": "epithelial",
+        "role": "reference",
+        "labels": [
+          "luminal adaptive secretory precursor cell of mammary gland",
+          "luminal hormone-sensing cell of mammary gland",
+          "basal-myoepithelial cell of mammary gland",
+          "luminal epithelial cell of mammary gland",
+          "mammary gland epithelial cell"
+        ]
+      },
+      "luminal_adaptive_secretory_precursor": {
+        "lineage": "epithelial",
+        "role": "reference_subtype",
+        "labels": [
+          "luminal adaptive secretory precursor cell of mammary gland"
+        ]
+      },
+      "luminal_hormone_sensing": {
+        "lineage": "epithelial",
+        "role": "reference_subtype",
+        "labels": [
+          "luminal hormone-sensing cell of mammary gland"
+        ]
+      },
+      "basal_myoepithelial": {
+        "lineage": "epithelial",
+        "role": "reference_subtype",
+        "labels": [
+          "basal-myoepithelial cell of mammary gland"
+        ]
+      },
+      "luminal_epithelial": {
+        "lineage": "epithelial",
+        "role": "reference_subtype",
+        "labels": [
+          "luminal epithelial cell of mammary gland"
+        ]
+      },
+      "other_mammary_epithelial": {
+        "lineage": "epithelial",
+        "role": "reference_subtype",
+        "labels": [
+          "mammary gland epithelial cell"
+        ]
+      },
+      "homeostatic_fibroblast": {
+        "lineage": "fibroblast_stromal",
+        "role": "reference",
+        "labels": [
+          "fibroblast of mammary gland"
+        ]
+      },
+      "vascular_endothelial": {
+        "lineage": "vascular_endothelial",
+        "role": "reference",
+        "labels": [
+          "blood vessel endothelial cell"
+        ]
+      },
+      "lymphatic_endothelial": {
+        "lineage": "lymphatic_endothelial",
+        "role": "exploratory",
+        "labels": [
+          "endothelial cell of lymphatic vessel"
+        ]
+      },
+      "perivascular": {
+        "lineage": "perivascular_mural",
+        "role": "reference",
+        "labels": [
+          "perivascular cell"
+        ]
+      },
+      "mural": {
+        "lineage": "perivascular_mural",
+        "role": "exploratory",
+        "labels": [
+          "mural cell"
+        ]
+      },
+      "T_cells": {
+        "lineage": "immune",
+        "role": "exploratory",
+        "labels": [
+          "CD4-positive helper T cell",
+          "CD8-positive, alpha-beta memory T cell",
+          "Tc1 cell",
+          "effector memory CD8-positive, alpha-beta T cell",
+          "naive thymus-derived CD4-positive, alpha-beta T cell",
+          "mature NK T cell"
+        ]
+      },
+      "B_cells": {
+        "lineage": "immune",
+        "role": "exploratory",
+        "labels": [
+          "class switched memory B cell",
+          "naive B cell",
+          "unswitched memory B cell"
+        ]
+      },
+      "myeloid": {
+        "lineage": "immune",
+        "role": "exploratory",
+        "labels": [
+          "macrophage",
+          "dendritic cell"
+        ]
+      },
+      "plasma_cells": {
+        "lineage": "immune",
+        "role": "exploratory",
+        "labels": [
+          "plasma cell"
+        ]
+      }
+    },
+    "csv_report": "hox_donor_detectability.csv"
+  },
+  "wu": {
+    "matrix_shape_genes_by_cells": [
+      29733,
+      100064
+    ],
+    "donor_count": 26,
+    "cell_count": 100064,
+    "raw_integer_count_matrix": true
+  },
+  "reed": {
+    "file": "HBCA_Global.h5ad",
+    "matrix_shape_cells_by_features": [
+      803283,
+      33604
+    ],
+    "selected_reference_condition": "reduction_mammoplasty",
+    "reference_donors": 22,
+    "reference_cells": 325777,
+    "reference_cells_before_qc_mask": 325777,
+    "excluded_cells_in_reference": 0,
+    "qc_exclusion_mask_applied": false,
+    "raw_matrix_used": true,
+    "gene_name_annotations_unique": true,
+    "hox_features_present": {
+      "HOXB7": true,
+      "HOXB9": true,
+      "HOXB13": true,
+      "HOXD3": true,
+      "HOXA5": true,
+      "HOXA9": true,
+      "HOXC6": true,
+      "HOXD10": true,
+      "HOXC9": true
+    }
+  },
+  "interpretation_note": "Donor detectability depends on cell yield and is not a donor-level differential-expression result. A single positive cell is a permissive screen; review both the >=1 and >=10 positive-cell donor counts. Cross-study populations are candidate lineage matches, not exact cell-state matches. Reed sample enrichment affects cell numbers."
+}

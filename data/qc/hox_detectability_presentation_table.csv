@@ -1,0 +1,10 @@
+Population,Dataset,Cells (donors with cells),HOXB7 donors detected,HOXB9 donors detected,HOXB13 donors detected,HOXD3 donors detected
+Malignant epithelial,Wu,"24,489 (20)",19/20,11/20,13/20,7/20
+Annotated normal epithelial,Wu,"4,355 (13)",6/13,2/13,3/13,1/13
+"Epithelial, combined subtypes",Reed,"152,871 (22)",22/22,21/22,2/22,13/22
+Cancer-associated fibroblasts,Wu,"6,573 (26)",24/26,1/26,3/26,14/26
+Homeostatic fibroblasts,Reed,"67,127 (22)",21/22,20/22,6/22,21/22
+Vascular endothelial,Wu,"7,605 (26)",26/26,18/26,1/26,22/26
+Vascular endothelial,Reed,"52,963 (22)",22/22,22/22,2/22,22/22
+Perivascular-like,Wu,"5,423 (26)",25/26,4/26,4/26,13/26
+Perivascular,Reed,"39,334 (22)",21/22,19/22,5/22,21/22
