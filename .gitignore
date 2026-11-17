@@ -11,3 +11,13 @@ __pycache__/
 /data/raw/
 /data/interim/
 /data/processed/
+
+# Keep local report drafts and intermediate figure exports out of the public repo.
+/data/qc/*QC report.docx
+/data/qc/RBIF120_QC_Report.docx
+/data/qc/RBIF120_QC_Report_with_repository_link.docx
+/data/qc/RBIF120_QC_Visuals.docx
+/data/qc/RBIF120_QC_Visuals_with_metric_comparison.docx
+/data/qc/qc_cutoff_metric_source_comparison*.png
+/data/qc/qc_readiness_report.md
+/data/qc/reed_qc_sensitivity_visual.png
