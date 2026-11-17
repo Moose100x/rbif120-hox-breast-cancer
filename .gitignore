@@ -6,6 +6,7 @@ __pycache__/
 *.pdf
 *.pptx
 ~$*
+/dataset_audit.json
 
 # Raw and intermediate datasets are obtained separately and are not committed.
 /data/raw/
