@@ -1,5 +1,72 @@
 {
   "generated_at_utc": "2026-11-28T15:49:05Z",
+  "references": [
+    {
+      "id": "[1]",
+      "citation": "Wu, S. Z., et al. (2021). A single-cell and spatially resolved atlas of human breast cancers. Nature Genetics, 53, 1334-1347.",
+      "doi": "https://doi.org/10.1038/s41588-021-00911-1",
+      "supports": "Source breast-cancer single-cell dataset (GSE176078)."
+    },
+    {
+      "id": "[2]",
+      "citation": "Squair, J. W., et al. (2021). Confronting false discoveries in single-cell differential expression. Nature Communications, 12, 5692.",
+      "doi": "https://doi.org/10.1038/s41467-021-25960-2",
+      "supports": "Donor-aware inference and aggregation of single-cell data."
+    },
+    {
+      "id": "[3]",
+      "citation": "Muzellec, B., et al. (2023). PyDESeq2: a Python package for bulk RNA-seq differential expression analysis. Bioinformatics, 39(9), btad547.",
+      "doi": "https://doi.org/10.1093/bioinformatics/btad547",
+      "supports": "Paired pseudobulk differential-expression analysis reported as prior context."
+    },
+    {
+      "id": "[4]",
+      "citation": "Subramanian, A., et al. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences, 102(43), 15545-15550.",
+      "doi": "https://doi.org/10.1073/pnas.0506580102",
+      "supports": "Preranked GSEA comparator."
+    },
+    {
+      "id": "[5]",
+      "citation": "Wu, D., & Smyth, G. K. (2012). Camera: A competitive gene set test accounting for inter-gene correlation. Nucleic Acids Research, 40(17), e133.",
+      "doi": "https://doi.org/10.1093/nar/gks461",
+      "supports": "Full-data CAMERA test and inter-gene correlation handling."
+    },
+    {
+      "id": "[6]",
+      "citation": "Law, C. W., Chen, Y., Shi, W., & Smyth, G. K. (2014). voom: Precision weights unlock linear model analysis tools for RNA-seq read counts. Genome Biology, 15, R29.",
+      "doi": "https://doi.org/10.1186/gb-2014-15-2-r29",
+      "supports": "Voom transformation and precision weights."
+    },
+    {
+      "id": "[7]",
+      "citation": "Robinson, M. D., & Oshlack, A. (2010). A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biology, 11, R25.",
+      "doi": "https://doi.org/10.1186/gb-2010-11-3-r25",
+      "supports": "TMM library-size normalization."
+    },
+    {
+      "id": "[8]",
+      "citation": "Liberzon, A., et al. (2015). The Molecular Signatures Database Hallmark Gene Set Collection. Cell Systems, 1(6), 417-425.",
+      "doi": "https://doi.org/10.1016/j.cels.2015.12.004",
+      "supports": "Hallmark gene-set collection."
+    },
+    {
+      "id": "[9]",
+      "citation": "Gillespie, M., et al. (2022). The Reactome Pathway Knowledgebase 2022. Nucleic Acids Research, 50(D1), D687-D692.",
+      "doi": "https://doi.org/10.1093/nar/gkab1028",
+      "supports": "Reactome pathway gene sets."
+    }
+  ],
+  "citation_map": {
+    "dataset": "[1]",
+    "donor_aware_single_cell_analysis": "[2]",
+    "pseudobulk_differential_expression": "[3]",
+    "preranked_gsea": "[4]",
+    "camera_and_inter_gene_correlation": "[5]",
+    "voom_precision_weights": "[6]",
+    "tmm_normalization": "[7]",
+    "hallmark_gene_sets": "[8]",
+    "reactome_gene_sets": "[9]"
+  },
   "method": {
     "test": "limma full-data camera()",
     "model_formula": "~ donor + status",

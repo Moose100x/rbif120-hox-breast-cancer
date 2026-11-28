@@ -17,11 +17,25 @@ Obtain the study data from the original sources:
 
 Place the Wu archive at `data/raw/wu/GSE176078_Wu_etal_2021_BRCA_scRNASeq.tar.gz`
 and the Reed atlas file at `HBCA_Global.h5ad` before running the analyses.
+The analysis scripts also expect the curated human gene-set GMT at
+`data/signatures/wu_hox_programs_msigdb_2026.2.Hs.gmt`. This MSigDB-derived
+file is not redistributed in the repository; obtain the matching human
+MSigDB release from the official site under its terms of use, then retain the
+following ten pathway names when preparing the local GMT file:
+`HALLMARK_FATTY_ACID_METABOLISM`, `HALLMARK_CHOLESTEROL_HOMEOSTASIS`,
+`REACTOME_PHOSPHOLIPID_METABOLISM`, `REACTOME_MEMBRANE_TRAFFICKING`,
+`HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION`, `HALLMARK_HYPOXIA`,
+`HALLMARK_E2F_TARGETS`, `HALLMARK_G2M_CHECKPOINT`,
+`HALLMARK_ANGIOGENESIS`, and
+`REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION`.
 
 ## Workflow
 
 The scripts expect Python with Scanpy, AnnData, NumPy, pandas, SciPy, and
 Matplotlib.
+The paired pseudobulk DE step additionally uses PyDESeq2, installed with
+`python -m pip install -r requirements-analysis.txt`. The CAMERA step requires
+R with the `edgeR`, `limma`, and `jsonlite` packages.
 
 1. `python qc_atlas_inputs.py` validates input structure, recomputes available
    QC metrics, checks the published hard cutoffs, and writes a diagnostic Reed
@@ -89,7 +103,8 @@ Matplotlib.
 The Week 4 analysis uses donor pseudobulk as the unit of replication. Donor
 groups are split at the median pseudobulk expression for each priority HOX
 gene; pathway scores use the versioned Hallmark and Reactome gene sets in
-`data/signatures/`. The signatures operationalize lipid metabolism,
+`data/signatures/` (downloaded locally as described above). The signatures
+operationalize lipid metabolism,
 phospholipid/membrane trafficking, EMT, hypoxia, proliferation, angiogenesis,
 and extracellular-matrix organization. Membrane trafficking and ECM
 organization are related proxies rather than direct measurements of membrane
@@ -203,7 +218,14 @@ preranked GSEA and full-data CAMERA pathway results.
 
 - Wu et al. (2021), *Nature Genetics*. DOI: <https://doi.org/10.1038/s41588-021-00911-1>
 - Reed et al. (2024), *Nature Genetics*. DOI: <https://doi.org/10.1038/s41588-024-01688-9>
+- Squair et al. (2021), donor-aware single-cell differential-expression methods, *Nature Communications*. DOI: <https://doi.org/10.1038/s41467-021-25960-2>
+- Muzellec et al. (2023), PyDESeq2, *Bioinformatics*. DOI: <https://doi.org/10.1093/bioinformatics/btad547>
+- Subramanian et al. (2005), gene set enrichment analysis, *PNAS*. DOI: <https://doi.org/10.1073/pnas.0506580102>
+- Wu & Smyth (2012), CAMERA, *Nucleic Acids Research*. DOI: <https://doi.org/10.1093/nar/gks461>
+- Law et al. (2014), voom, *Genome Biology*. DOI: <https://doi.org/10.1186/gb-2014-15-2-r29>
+- Robinson & Oshlack (2010), TMM normalization, *Genome Biology*. DOI: <https://doi.org/10.1186/gb-2010-11-3-r25>
 - MSigDB Hallmark collection: Liberzon et al. (2015), *Cell Systems*.
   <https://doi.org/10.1016/j.cels.2015.12.004>
 - MSigDB gene sets, human release 2026.2.Hs:
   <https://www.gsea-msigdb.org/gsea/msigdb/collections.jsp>
+- Reactome Pathway Knowledgebase: Gillespie et al. (2022), *Nucleic Acids Research*. DOI: <https://doi.org/10.1093/nar/gkab1028>
