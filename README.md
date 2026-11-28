@@ -223,7 +223,6 @@ preranked GSEA and full-data CAMERA pathway results.
 - Subramanian et al. (2005), gene set enrichment analysis, *PNAS*. DOI: <https://doi.org/10.1073/pnas.0506580102>
 - Wu & Smyth (2012), CAMERA, *Nucleic Acids Research*. DOI: <https://doi.org/10.1093/nar/gks461>
 - Law et al. (2014), voom, *Genome Biology*. DOI: <https://doi.org/10.1186/gb-2014-15-2-r29>
-- Ritchie et al. (2015), limma, *Nucleic Acids Research*. DOI: <https://doi.org/10.1093/nar/gkv007>
 - Robinson & Oshlack (2010), TMM normalization, *Genome Biology*. DOI: <https://doi.org/10.1186/gb-2010-11-3-r25>
 - MSigDB Hallmark collection: Liberzon et al. (2015), *Cell Systems*.
   <https://doi.org/10.1016/j.cels.2015.12.004>
