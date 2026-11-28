@@ -1,0 +1,358 @@
+{
+  "generated_at_utc": "2026-11-28T15:49:05Z",
+  "method": {
+    "test": "limma full-data camera()",
+    "model_formula": "~ donor + status",
+    "contrast": "Detected versus Undetected",
+    "normalization": "edgeR TMM effective library sizes",
+    "mean_variance": "limma voom; voom precision weights passed to camera()",
+    "inter_gene_correlation": {
+      "value": 0.01,
+      "source": "limma camera() documented default, specified explicitly",
+      "estimation": "Fixed value; not estimated from these data",
+      "rationale": "limma documentation describes 0.01 as a useful compromise between strict error-rate control and ranking biologically interpretable sets. The fixed value was not chosen because data estimation was unavailable."
+    },
+    "use_ranks": false,
+    "allow_negative_correlation": false,
+    "multiple_testing": "Benjamini-Hochberg across the same ten prespecified pathways",
+    "input_count_matrix": "wu_hoxb7_paired_pseudobulk_de_raw_counts_filtered.csv",
+    "input_sample_metadata": "wu_hoxb7_paired_pseudobulk_de_sample_metadata.csv",
+    "input_gene_count": 13748,
+    "additional_gene_filtering": "None; used the existing DE-filtered count matrix unchanged",
+    "paired_samples": 24,
+    "donor_pairs": 12,
+    "pathway_coverage": [
+      {
+        "gene_set": "HALLMARK_FATTY_ACID_METABOLISM",
+        "input_gene_count": 158,
+        "mapped_gene_count": 134,
+        "matches_original_gsea_coverage": true
+      },
+      {
+        "gene_set": "HALLMARK_CHOLESTEROL_HOMEOSTASIS",
+        "input_gene_count": 74,
+        "mapped_gene_count": 67,
+        "matches_original_gsea_coverage": true
+      },
+      {
+        "gene_set": "REACTOME_PHOSPHOLIPID_METABOLISM",
+        "input_gene_count": 212,
+        "mapped_gene_count": 161,
+        "matches_original_gsea_coverage": true
+      },
+      {
+        "gene_set": "REACTOME_MEMBRANE_TRAFFICKING",
+        "input_gene_count": 630,
+        "mapped_gene_count": 552,
+        "matches_original_gsea_coverage": true
+      },
+      {
+        "gene_set": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+        "input_gene_count": 200,
+        "mapped_gene_count": 163,
+        "matches_original_gsea_coverage": true
+      },
+      {
+        "gene_set": "HALLMARK_HYPOXIA",
+        "input_gene_count": 200,
+        "mapped_gene_count": 171,
+        "matches_original_gsea_coverage": true
+      },
+      {
+        "gene_set": "HALLMARK_E2F_TARGETS",
+        "input_gene_count": 200,
+        "mapped_gene_count": 194,
+        "matches_original_gsea_coverage": true
+      },
+      {
+        "gene_set": "HALLMARK_G2M_CHECKPOINT",
+        "input_gene_count": 200,
+        "mapped_gene_count": 187,
+        "matches_original_gsea_coverage": true
+      },
+      {
+        "gene_set": "HALLMARK_ANGIOGENESIS",
+        "input_gene_count": 36,
+        "mapped_gene_count": 26,
+        "matches_original_gsea_coverage": true
+      },
+      {
+        "gene_set": "REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION",
+        "input_gene_count": 321,
+        "mapped_gene_count": 198,
+        "matches_original_gsea_coverage": true
+      }
+    ]
+  },
+  "estimated_correlation_sensitivity": {
+    "method": "Same limma full-data camera() model with inter.gene.cor=NA",
+    "estimation": "CAMERA estimates one residual inter-gene correlation per gene set from the voom-weighted residuals of the fitted full-data model.",
+    "residual_degrees_of_freedom": 11,
+    "additional_gene_filtering": "None; same existing 13,748-gene input and pathways",
+    "pathways_with_estimable_correlation": 10,
+    "estimated_correlation_range": [-0.00111099, 0.07306398],
+    "pathways_with_bh_q_lt_0_05": 0,
+    "directions_agree_with_fixed_0_01_camera": 10,
+    "directions_agree_with_gsea": 9,
+    "pathways": [
+      {
+        "gene_set": "HALLMARK_FATTY_ACID_METABOLISM",
+        "estimated_inter_gene_correlation": 0.02740205,
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.42395054,
+        "camera_bh_q_value": 0.59181839,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.37411771,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": true
+      },
+      {
+        "gene_set": "HALLMARK_CHOLESTEROL_HOMEOSTASIS",
+        "estimated_inter_gene_correlation": 0.02356572,
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.37857422,
+        "camera_bh_q_value": 0.59181839,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.37411771,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": true
+      },
+      {
+        "gene_set": "REACTOME_PHOSPHOLIPID_METABOLISM",
+        "estimated_inter_gene_correlation": -0.00111099,
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.82527803,
+        "camera_bh_q_value": 0.91697559,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.97569877,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": false
+      },
+      {
+        "gene_set": "REACTOME_MEMBRANE_TRAFFICKING",
+        "estimated_inter_gene_correlation": 0.00722123,
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.97286381,
+        "camera_bh_q_value": 0.97286381,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.97569877,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": true
+      },
+      {
+        "gene_set": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+        "estimated_inter_gene_correlation": 0.02263452,
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.12537316,
+        "camera_bh_q_value": 0.59181839,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.13504672,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": true
+      },
+      {
+        "gene_set": "HALLMARK_HYPOXIA",
+        "estimated_inter_gene_correlation": 0.02838255,
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.11260687,
+        "camera_bh_q_value": 0.59181839,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.11433717,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": true
+      },
+      {
+        "gene_set": "HALLMARK_E2F_TARGETS",
+        "estimated_inter_gene_correlation": 0.0348995,
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.26567699,
+        "camera_bh_q_value": 0.59181839,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.19036951,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": true
+      },
+      {
+        "gene_set": "HALLMARK_G2M_CHECKPOINT",
+        "estimated_inter_gene_correlation": 0.02144575,
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.44806657,
+        "camera_bh_q_value": 0.59181839,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.37411771,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": true
+      },
+      {
+        "gene_set": "HALLMARK_ANGIOGENESIS",
+        "estimated_inter_gene_correlation": 0.07306398,
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.47345471,
+        "camera_bh_q_value": 0.59181839,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.37411771,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": true
+      },
+      {
+        "gene_set": "REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION",
+        "estimated_inter_gene_correlation": 0.02474723,
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.28899558,
+        "camera_bh_q_value": 0.59181839,
+        "significant_q_lt_0_05": false,
+        "fixed_0_01_camera_bh_q_value": 0.29399589,
+        "fixed_and_estimated_directions_agree": true,
+        "direction_agrees_with_gsea": true
+      }
+    ],
+    "output_csv": "wu_hoxb7_paired_pseudobulk_camera_estimated_correlation_sensitivity.csv"
+  },
+  "software": {
+    "R": "R version 4.5.1 (2025-06-13 ucrt)",
+    "limma": "3.66.0",
+    "edgeR": "4.8.2",
+    "jsonlite": "2.0.0"
+  },
+  "results_summary": {
+    "pathways_tested": 10,
+    "camera_bh_q_lt_0_05": 0,
+    "direction_agreement_with_gsea": 9,
+    "significant_in_both": 0,
+    "significant_gsea_only": 5,
+    "significant_camera_only": 0,
+    "pathways": [
+      {
+        "gene_set": "HALLMARK_FATTY_ACID_METABOLISM",
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.24152895,
+        "camera_bh_q_value": 0.37411771,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Undetected",
+        "gsea_nes": -1.18367673,
+        "gsea_nominal_p_value": 0.05019498,
+        "gsea_bh_q_value": 0.0836583,
+        "direction_agreement": true,
+        "significance_overlap": "Neither"
+      },
+      {
+        "gene_set": "HALLMARK_CHOLESTEROL_HOMEOSTASIS",
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.25525528,
+        "camera_bh_q_value": 0.37411771,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Undetected",
+        "gsea_nes": -1.06000935,
+        "gsea_nominal_p_value": 0.14148585,
+        "gsea_bh_q_value": 0.18160684,
+        "direction_agreement": true,
+        "significance_overlap": "Neither"
+      },
+      {
+        "gene_set": "REACTOME_PHOSPHOLIPID_METABOLISM",
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.88809112,
+        "camera_bh_q_value": 0.97569877,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Detected",
+        "gsea_nes": 0.95661811,
+        "gsea_nominal_p_value": 0.34826517,
+        "gsea_bh_q_value": 0.34826517,
+        "direction_agreement": false,
+        "significance_overlap": "Neither"
+      },
+      {
+        "gene_set": "REACTOME_MEMBRANE_TRAFFICKING",
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.97569877,
+        "camera_bh_q_value": 0.97569877,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Undetected",
+        "gsea_nes": -0.98990871,
+        "gsea_nominal_p_value": 0.14528547,
+        "gsea_bh_q_value": 0.18160684,
+        "direction_agreement": true,
+        "significance_overlap": "Neither"
+      },
+      {
+        "gene_set": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.02700934,
+        "camera_bh_q_value": 0.13504672,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Detected",
+        "gsea_nes": 1.64144982,
+        "gsea_nominal_p_value": 0.00029997,
+        "gsea_bh_q_value": 0.0009999,
+        "direction_agreement": true,
+        "significance_overlap": "GSEA only"
+      },
+      {
+        "gene_set": "HALLMARK_HYPOXIA",
+        "direction": "HOXB7-Undetected",
+        "camera_p_value": 0.01143372,
+        "camera_bh_q_value": 0.11433717,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Undetected",
+        "gsea_nes": -1.88314565,
+        "gsea_nominal_p_value": 0.00009999,
+        "gsea_bh_q_value": 0.00049995,
+        "direction_agreement": true,
+        "significance_overlap": "GSEA only"
+      },
+      {
+        "gene_set": "HALLMARK_E2F_TARGETS",
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.05711085,
+        "camera_bh_q_value": 0.19036951,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Detected",
+        "gsea_nes": 1.77582021,
+        "gsea_nominal_p_value": 0.00009999,
+        "gsea_bh_q_value": 0.00049995,
+        "direction_agreement": true,
+        "significance_overlap": "GSEA only"
+      },
+      {
+        "gene_set": "HALLMARK_G2M_CHECKPOINT",
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.29929417,
+        "camera_bh_q_value": 0.37411771,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Detected",
+        "gsea_nes": 1.42998126,
+        "gsea_nominal_p_value": 0.00649935,
+        "gsea_bh_q_value": 0.0129987,
+        "direction_agreement": true,
+        "significance_overlap": "GSEA only"
+      },
+      {
+        "gene_set": "HALLMARK_ANGIOGENESIS",
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.26453727,
+        "camera_bh_q_value": 0.37411771,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Detected",
+        "gsea_nes": 0.98985512,
+        "gsea_nominal_p_value": 0.25887411,
+        "gsea_bh_q_value": 0.2876379,
+        "direction_agreement": true,
+        "significance_overlap": "Neither"
+      },
+      {
+        "gene_set": "REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION",
+        "direction": "HOXB7-Detected",
+        "camera_p_value": 0.11759836,
+        "camera_bh_q_value": 0.29399589,
+        "camera_significant_q_lt_0_05": false,
+        "gsea_direction": "HOXB7-Detected",
+        "gsea_nes": 1.42737401,
+        "gsea_nominal_p_value": 0.00479952,
+        "gsea_bh_q_value": 0.0119988,
+        "direction_agreement": true,
+        "significance_overlap": "GSEA only"
+      }
+    ]
+  },
+  "interpretation_note": "CAMERA is a complementary competitive gene-set test. Its direction is relative to the Detected-versus-Undetected contrast. The fixed 0.01 inter-gene correlation is limma's documented default; a separate per-set estimated-correlation sensitivity is also reported. Estimates are based on only 11 residual degrees of freedom and should be treated as uncertain. Results are exploratory with 12 donor pairs."
+}
