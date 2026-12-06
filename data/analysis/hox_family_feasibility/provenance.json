@@ -1,0 +1,89 @@
+{
+  "inputs": {
+    "GSE176078_Wu_etal_2021_BRCA_scRNASeq.tar.gz": {
+      "bytes": 558829202,
+      "mtime_ns": 1793979761260758200
+    },
+    "HBCA_Global.h5ad": {
+      "bytes": 8336712858,
+      "mtime_ns": 1794015170405888200
+    }
+  },
+  "software": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "anndata": "0.13.4",
+    "matplotlib": "3.11.2"
+  },
+  "genes": [
+    "HOXA1",
+    "HOXA2",
+    "HOXA3",
+    "HOXA4",
+    "HOXA5",
+    "HOXA6",
+    "HOXA7",
+    "HOXA9",
+    "HOXA10",
+    "HOXA11",
+    "HOXA13",
+    "HOXB1",
+    "HOXB2",
+    "HOXB3",
+    "HOXB4",
+    "HOXB5",
+    "HOXB6",
+    "HOXB7",
+    "HOXB8",
+    "HOXB9",
+    "HOXB13",
+    "HOXC4",
+    "HOXC5",
+    "HOXC6",
+    "HOXC8",
+    "HOXC9",
+    "HOXC10",
+    "HOXC11",
+    "HOXC12",
+    "HOXC13",
+    "HOXD1",
+    "HOXD3",
+    "HOXD4",
+    "HOXD8",
+    "HOXD9",
+    "HOXD10",
+    "HOXD11",
+    "HOXD12",
+    "HOXD13"
+  ],
+  "wu_label_columns": [
+    "celltype_major",
+    "celltype_minor"
+  ],
+  "reed_reference_condition": "reduction_mammoplasty",
+  "reed_cell_type_labels": {
+    "epithelial_all": [
+      "luminal adaptive secretory precursor cell of mammary gland",
+      "luminal hormone-sensing cell of mammary gland",
+      "basal-myoepithelial cell of mammary gland",
+      "luminal epithelial cell of mammary gland",
+      "mammary gland epithelial cell"
+    ],
+    "homeostatic_fibroblast": [
+      "fibroblast of mammary gland"
+    ],
+    "vascular_endothelial": [
+      "blood vessel endothelial cell"
+    ],
+    "perivascular": [
+      "perivascular cell"
+    ],
+    "mural": [
+      "mural cell"
+    ],
+    "lymphatic_endothelial": [
+      "endothelial cell of lymphatic vessel"
+    ]
+  }
+}
