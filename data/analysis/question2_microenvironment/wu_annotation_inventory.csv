@@ -1,0 +1,30 @@
+celltype_major,celltype_minor,cells
+B-cells,B cells Memory,2581
+B-cells,B cells Naive,625
+CAFs,CAFs MSC iCAF-like,3153
+CAFs,CAFs myCAF-like,3420
+Cancer Epithelial,Cancer Basal SC,4312
+Cancer Epithelial,Cancer Cycling,5359
+Cancer Epithelial,Cancer Her2 SC,3708
+Cancer Epithelial,Cancer LumA SC,7742
+Cancer Epithelial,Cancer LumB SC,3368
+Endothelial,Endothelial ACKR1,4611
+Endothelial,Endothelial CXCL12,1644
+Endothelial,Endothelial Lymphatic LYVE1,203
+Endothelial,Endothelial RGS5,1147
+Myeloid,Cycling_Myeloid,463
+Myeloid,DCs,955
+Myeloid,Macrophage,5929
+Myeloid,Monocyte,2328
+Normal Epithelial,Luminal Progenitors,1992
+Normal Epithelial,Mature Luminal,1265
+Normal Epithelial,Myoepithelial,1098
+PVL,Cycling PVL,50
+PVL,PVL Differentiated,3487
+PVL,PVL Immature,1886
+Plasmablasts,Plasmablasts,3524
+T-cells,Cycling T-cells,1528
+T-cells,NK cells,1846
+T-cells,NKT cells,1122
+T-cells,T cells CD4+,19231
+T-cells,T cells CD8+,11487

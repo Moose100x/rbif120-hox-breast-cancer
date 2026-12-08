@@ -1,0 +1,4 @@
+# Preserve the recorded byte hashes across Git checkout settings.
+analysis_plan.md -text
+README.md -text
+question2_associations.csv -text

@@ -1,0 +1,18 @@
+{
+  "wu_archive": "GSE176078_Wu_etal_2021_BRCA_scRNASeq.tar.gz",
+  "wu_archive_bytes": 558829202,
+  "wu_archive_mtime_ns": 1793979761260758200,
+  "sha256": {
+    "wu_hox_programs_msigdb_2026.2.Hs.gmt": "a9fde982cb98bf07b99b8e658c299a833283d0da55b5bbd5fee9b18d445cac83",
+    "population_metrics.csv": "542b4c32395a65760caf665967edd0a0715d963eb84b369efdf6266f2aa235aa",
+    "analysis_plan.md": "00ef0008439cc05021300a00f621cc162d60856ea1e45438ae5fde27712c6551"
+  },
+  "seed": 20261208,
+  "permutations": 99999,
+  "software": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}
