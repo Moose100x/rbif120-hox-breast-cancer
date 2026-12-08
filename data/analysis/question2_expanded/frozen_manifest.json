@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-12-08T05:35:18.445323+00:00",
+  "tme_tests": 1570,
+  "permutations": 99999,
+  "seed": 20261208,
+  "wu_archive": {
+    "file": "GSE176078_Wu_etal_2021_BRCA_scRNASeq.tar.gz",
+    "bytes": 558829202,
+    "mtime_ns": 1793979761260758200
+  },
+  "plan_sha256": "7c24f1a2c4973d221383661bf55f7fdf6577e0f1fe10e97dcf5c43da5d458672",
+  "gmt_sha256": "a9fde982cb98bf07b99b8e658c299a833283d0da55b5bbd5fee9b18d445cac83",
+  "prepared_sha256": {
+    "population_inventory.csv": "ffb244d14918a1137f277d1f35a0a7f858ae1a188ce6e556d7a1acc142574690",
+    "gene_eligibility.csv": "45145b400c6aaf0a0330f923649579f9bd1b1c3991bd3920999a678c63828e92",
+    "pathway_eligibility.csv": "c8c599110c9c40e805392f2d1e51e0d1a048053ad45ee0f6e29d0fa72f0b9385",
+    "comparison_manifest.csv": "58e0efba557e805bd3c69c4e3e470fc3a037d8340da08880896bdbec1ef2541b",
+    "donor_qc.csv": "2f577bf8e9e9061770c0216e4fbb3b8db9165f2e88c33ab69742088522b79e34",
+    "prepared_donor_scores.csv": "5ef042897d3fe8e5baac574d910ab3889c6848a1fd60f2d30c56a15a51561fd2"
+  },
+  "legacy_inputs_sha256": {
+    "analysis_plan.md": "00ef0008439cc05021300a00f621cc162d60856ea1e45438ae5fde27712c6551",
+    "question2_associations.csv": "8e1d13effed99f046c9a075944d9b8a6b563d9c395bdf00d77e564f71a0b48ed",
+    "README.md": "55c6477449bcba6a9c9a0667e71c1b6b48c75d1ec7bdc3ff8925d4cfd6816116"
+  },
+  "software": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "anndata": "0.13.4"
+  }
+}

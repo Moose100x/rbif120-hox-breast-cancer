@@ -1,0 +1,7 @@
+# Preserve the recorded byte hashes across Git checkout settings.
+analysis_plan.md -text
+comparison_manifest.csv -text
+donor_qc.csv -text
+gene_eligibility.csv -text
+pathway_eligibility.csv -text
+population_inventory.csv -text

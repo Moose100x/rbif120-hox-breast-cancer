@@ -1,0 +1,28 @@
+# Expanded Wu HOX Microenvironment Screen
+
+This plan was fixed before computing any expanded-screen associations. The earlier 18-test secondary analysis, its correction, and the primary malignant epithelial analysis remain separate. The expanded screen asks how all 39 canonical HOX genes covary with six existing signatures in the annotated Wu tumor microenvironment.
+
+## Population inventory and scope
+
+Inventory every label at the author-supplied major, minor, and subset levels, with minor and subset labels nested within their major population. Include all distinct cell memberships from stromal, vascular, perivascular, lymphatic, immune, and any other annotated tumor microenvironment groups. Add the blood endothelial pool by excluding LYVE1 lymphatic cells from broad endothelium, retaining the broad and fine author-defined groups as well. Exact duplicate memberships share a canonical analysis row. The inventory records aliases and their canonical population. Major, minor, and subset groups can overlap and can share donors.
+
+Malignant and annotated normal epithelium, including their author-defined subgroups, are contextual references. Compute descriptive coefficients for eligible contextual comparisons and keep those comparisons outside the tumor microenvironment testing family. List adipose-associated cells as unavailable if the release has no matching author annotation. Do not infer a new cell label from expression.
+
+Use fatty acid metabolism, cholesterol homeostasis, phospholipid metabolism, membrane trafficking, extracellular matrix organization, and angiogenesis from the existing MSigDB 2026.2.Hs GMT. Exclude all 39 canonical HOX genes from every pathway score where present to avoid predictor overlap, while retaining the original GMT.
+
+## Eligibility before testing
+
+1. Aggregate counts by original donor and population. Retain a donor pseudobulk with an unambiguous clinical subtype, at least **20 total cells**, and at least **20,000 raw UMIs** summed over genes outside the canonical HOX panel. This is a library-quality threshold across all cells, with no split by HOX detection. Drop subtype blocks with fewer than three donor pseudobulks, and require at least **12 retained donors in at least two subtype blocks** per population.
+2. A HOX feature must map uniquely. Among retained donors, require at least **eight donors with three or more raw-positive cells**, at least **six distinct donor expression values** including zeros, and nonzero expression-rank variance after centering within subtype. Zero-count donors are retained in associations. This threshold measures coverage and variability and does not require 20 cells in both detection groups.
+3. For pathway scores, require at least **20 scored genes** and at least **25% of the source non-HOX gene set**. A scored gene must map uniquely, have a positive pseudobulk count in at least three retained donors, and vary after normalization. Require nonzero subtype-centered pathway rank variance. Normalize counts to counts per million non-HOX UMIs and use log₂(1 + CPM). Score each pathway as the mean of sample-standardized gene expression within the retained population.
+4. Freeze a manifest containing every canonical population × 39 genes × six pathways, statuses, and exclusion reasons before running the association phase. Also report raw donor and cell coverage, the prefilter and retained donor cohorts, and gene and pathway eligibility metrics. The population coverage ledger distinguishes observed populations with ineligible tests, contextual estimates, and unavailable adipose-associated populations.
+
+## Testing and sensitivity
+
+Use the Pearson correlation of average ranks centered within clinical subtype as the primary effect. Test with two-sided Monte Carlo permutation of predictor ranks within subtype, with plus-one correction. Use a shared permutation schedule across all genes and pathways within a population. The permutation count is the greater of 99,999 or 40 times the frozen number of tests minus one, using seed 20261208. This keeps the nominal permutation resolution below 0.05 divided by the declared family size. Apply BH once across the entire declared tumor microenvironment family. Report BY-adjusted values as a dependence-sensitive check because donors, populations, and signatures overlap. No inference across populations is implied by different coefficients or q-values.
+
+For each eligible pair, report unadjusted Spearman correlation, a subtype-adjusted rank correlation with additional adjustment for median cell-level non-HOX UMI depth, donor cell count, and median mitochondrial fraction, and an additional descriptive coefficient adjusting for the first principal component of the fine author-state proportions where there is variable composition. Include leave-one-donor-out ranges, sign agreement, and the largest coefficient change, using fixed pathway scores and reranking and recentering on the remaining donors. These checks address technical and donor dependence without changing the primary family. Within-subtype exchangeability remains an assumption, especially if technical or composition variables affect both predictors and outcomes.
+
+## Outputs
+
+Provide the full tested and excluded comparison ledger, population-specific heatmaps for the adequately sampled lineages, and cross-population views aligned by HOX gene and pathway. Make nonsignificant tested estimates, contextual estimates, ineligible estimates, and unavailable populations distinguishable. Treat transcriptomic scores as proxies, use the donor as the repeat unit, and preserve all previous outputs.
