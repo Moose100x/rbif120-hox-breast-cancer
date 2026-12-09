@@ -1,4 +1,4 @@
-# RBIF 120: HOX Programs in Breast Cancer
+# Single-cell characterization of HOX-associated metabolic and microenvironmental programs in breast cancer
 
 This repository contains scripts and selected results for the RBIF 120 project
 on HOX-associated metabolic and microenvironmental programs in breast cancer.
