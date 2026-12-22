@@ -240,3 +240,7 @@ preranked GSEA and full-data CAMERA pathway results.
 - MSigDB gene sets, human release 2026.2.Hs:
   <https://www.gsea-msigdb.org/gsea/msigdb/collections.jsp>
 - Reactome Pathway Knowledgebase: Gillespie et al. (2022), *Nucleic Acids Research*. DOI: <https://doi.org/10.1093/nar/gkab1028>
+
+## Contributors
+
+- OpenAI Codex (AI-assisted methodological review, reproducibility checks, analysis scripts, figures, and repository finalization).
