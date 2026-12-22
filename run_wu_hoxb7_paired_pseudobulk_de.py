@@ -30,18 +30,23 @@ MIN_SAMPLES = 3
 
 def _build_pseudobulk(
     output_dir: Path,
+    *,
+    predictor: str = HOXB7,
+    expected_donors: int = 12,
+    pairs: pd.DataFrame | None = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame, dict[str, Any]]:
-    match_path = output_dir / MATCH_FILE
-    if not match_path.is_file():
-        raise FileNotFoundError(f"Annotation-stratified matches not found: {match_path}")
-    pairs = pd.read_csv(match_path)
+    if pairs is None:
+        match_path = output_dir / MATCH_FILE
+        if not match_path.is_file():
+            raise FileNotFoundError(f"Annotation-stratified matches not found: {match_path}")
+        pairs = pd.read_csv(match_path)
     selected = pairs.loc[
         np.isclose(pairs["caliper_log2_non_hoxb7_umis"], CALIPER_LOG2_UMI)
     ].copy()
     if selected.empty:
         raise RuntimeError(f"No matched pairs at caliper {CALIPER_LOG2_UMI}.")
-    if selected["donor_id"].nunique() != 12:
-        raise RuntimeError("Expected matched pairs from all 12 eligible donors.")
+    if selected["donor_id"].nunique() != expected_donors:
+        raise RuntimeError(f"Expected matched pairs from all {expected_donors} eligible donors.")
     if not (selected["detected_cell_id"] != selected["undetected_cell_id"]).all():
         raise RuntimeError("A cell is paired to itself.")
     for arm in ("detected_cell_id", "undetected_cell_id"):
@@ -55,8 +60,8 @@ def _build_pseudobulk(
     matrix, genes, metadata = _load_wu()
     if len(genes) != len(set(genes)):
         raise RuntimeError("Wu gene symbols are not unique.")
-    if HOXB7 not in genes:
-        raise RuntimeError(f"{HOXB7} is absent from the Wu matrix.")
+    if predictor not in genes:
+        raise RuntimeError(f"{predictor} is absent from the Wu matrix.")
     if not metadata.index.is_unique:
         raise RuntimeError("Wu cell identifiers are not unique.")
     if not np.allclose(matrix.data, np.rint(matrix.data)):
@@ -68,6 +73,8 @@ def _build_pseudobulk(
     )
     if not cell_ids.issubset(set(metadata.index.astype(str))):
         raise RuntimeError("Matched cell IDs are absent from Wu metadata.")
+    if "subtype" not in selected:
+        selected["subtype"] = metadata.loc[selected["detected_cell_id"], "subtype"].to_numpy()
     for cell_column in ("detected_cell_id", "undetected_cell_id"):
         cell_metadata = metadata.reindex(selected[cell_column].astype(str))
         if not cell_metadata["orig.ident"].astype(str).eq(
@@ -92,12 +99,12 @@ def _build_pseudobulk(
         ("undetected_cell_id", False),
     ):
         positions = metadata.index.get_indexer(selected[cell_column].astype(str))
-        hoxb7_counts = np.asarray(
-            matrix[gene_index[HOXB7], positions].toarray()
+        predictor_counts = np.asarray(
+            matrix[gene_index[predictor], positions].toarray()
         ).ravel()
-        if not np.equal(hoxb7_counts > 0, should_be_detected).all():
+        if not np.equal(predictor_counts > 0, should_be_detected).all():
             raise RuntimeError(
-                f"HOXB7 expression does not match the group label for {cell_column}."
+                f"{predictor} expression does not match the group label for {cell_column}."
             )
 
     samples: list[dict[str, object]] = []
@@ -161,8 +168,8 @@ def _build_pseudobulk(
     state_frame = pd.DataFrame(state_balance_rows)
     if not state_frame["detected_cells"].eq(state_frame["undetected_cells"]).all():
         raise RuntimeError("Matched donor-state cell totals differ between arms.")
-    # HOXB7 is excluded because its raw count defines the detected/undetected groups.
-    counts_by_sample = counts_by_sample.drop(columns=[HOXB7])
+    # The predictor's raw count defines the detected/undetected groups.
+    counts_by_sample = counts_by_sample.drop(columns=[predictor])
     keep = counts_by_sample.ge(MIN_COUNT).sum(axis=0).ge(MIN_SAMPLES)
     filtered_counts = counts_by_sample.loc[:, keep].copy()
     if filtered_counts.empty:
@@ -171,7 +178,7 @@ def _build_pseudobulk(
         raise RuntimeError("PyDESeq2 input contains non-integer counts.")
 
     details = {
-        "selected_caliper_log2_non_hoxb7_umis": CALIPER_LOG2_UMI,
+        f"selected_caliper_log2_non_{predictor.lower()}_umis": CALIPER_LOG2_UMI,
         "matched_pair_count": int(len(selected)),
         "donor_count": int(sample_metadata["donor"].nunique()),
         "sample_count": int(len(sample_metadata)),
@@ -179,7 +186,7 @@ def _build_pseudobulk(
             str(k): int(v)
             for k, v in wide_cells["Detected"].to_dict().items()
         },
-        "input_gene_count_excluding_HOXB7": int(counts_by_sample.shape[1]),
+        f"input_gene_count_excluding_{predictor}": int(counts_by_sample.shape[1]),
         "filtered_gene_count": int(filtered_counts.shape[1]),
         "count_filter": f">={MIN_COUNT} counts in >={MIN_SAMPLES} pseudobulk samples",
         "epithelial_state_strata_per_donor": {

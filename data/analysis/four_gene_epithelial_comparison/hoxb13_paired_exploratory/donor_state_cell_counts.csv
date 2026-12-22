@@ -1,0 +1,25 @@
+donor_id,epithelial_state,detected_cells,undetected_cells
+CID4066,Cancer Cycling,14,14
+CID4066,Cancer Her2 SC,80,80
+CID4290A,Cancer Basal SC,3,3
+CID4290A,Cancer Cycling,15,15
+CID4290A,Cancer Her2 SC,36,36
+CID4290A,Cancer LumA SC,456,456
+CID4290A,Cancer LumB SC,4,4
+CID4463,Cancer Cycling,3,3
+CID4463,Cancer LumA SC,29,29
+CID4495,Cancer Basal SC,111,111
+CID4495,Cancer Cycling,70,70
+CID44971,Cancer Basal SC,104,104
+CID44971,Cancer Cycling,44,44
+CID44991,Cancer Basal SC,24,24
+CID44991,Cancer Cycling,251,251
+CID44991,Cancer Her2 SC,328,328
+CID44991,Cancer LumA SC,2,2
+CID44991,Cancer LumB SC,6,6
+CID4513,Cancer Basal SC,42,42
+CID4513,Cancer Cycling,18,18
+CID45171,Cancer Cycling,13,13
+CID45171,Cancer Her2 SC,31,31
+CID4535,Cancer Cycling,2,2
+CID4535,Cancer LumB SC,45,45

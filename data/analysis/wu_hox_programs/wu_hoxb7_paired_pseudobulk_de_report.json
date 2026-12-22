@@ -1,0 +1,292 @@
+{
+  "generated_at_utc": "2026-11-20T02:37:11.761436+00:00",
+  "scope": "Paired pseudobulk differential-expression analysis of HOXB7-detected versus undetected malignant epithelial cells, restricted to one-to-one matches within donor and epithelial state at the 0.05 log2 non-HOXB7 UMI caliper. HOXB7 itself is excluded because it defines the groups. Matched cell pairs are aggregated by donor and status; cells are not treated as replicates.",
+  "input": {
+    "selected_caliper_log2_non_hoxb7_umis": 0.05,
+    "matched_pair_count": 2164,
+    "donor_count": 12,
+    "sample_count": 24,
+    "matched_cells_per_donor": {
+      "CID3921": 118,
+      "CID3948": 45,
+      "CID3963": 28,
+      "CID4066": 122,
+      "CID4067": 135,
+      "CID4290A": 448,
+      "CID4463": 60,
+      "CID44971": 77,
+      "CID4513": 219,
+      "CID45171": 214,
+      "CID4523": 172,
+      "CID4530N": 526
+    },
+    "input_gene_count_excluding_HOXB7": 29732,
+    "filtered_gene_count": 13748,
+    "count_filter": ">=10 counts in >=3 pseudobulk samples",
+    "epithelial_state_strata_per_donor": {
+      "CID3921": 2,
+      "CID3948": 2,
+      "CID3963": 2,
+      "CID4066": 2,
+      "CID4067": 3,
+      "CID4290A": 5,
+      "CID4463": 3,
+      "CID44971": 2,
+      "CID4513": 2,
+      "CID45171": 3,
+      "CID4523": 3,
+      "CID4530N": 5
+    }
+  },
+  "model": {
+    "software": {
+      "pydeseq2": "0.5.4"
+    },
+    "design": "~ donor + status",
+    "contrast": "Detected versus Undetected",
+    "normalization": "PyDESeq2 median-of-ratios poscounts size factors",
+    "multiple_testing": "Benjamini-Hochberg adjustment with independent filtering as implemented by PyDESeq2; Cook's filtering enabled.",
+    "effect_size": "PyDESeq2 log2 fold change, Detected / Undetected",
+    "design_matrix_columns": [
+      "Intercept",
+      "donor[T.CID3948]",
+      "donor[T.CID3963]",
+      "donor[T.CID4066]",
+      "donor[T.CID4067]",
+      "donor[T.CID4290A]",
+      "donor[T.CID4463]",
+      "donor[T.CID44971]",
+      "donor[T.CID4513]",
+      "donor[T.CID45171]",
+      "donor[T.CID4523]",
+      "donor[T.CID4530N]",
+      "status[T.Detected]"
+    ],
+    "contrast_vector": {
+      "Intercept": 0.0,
+      "donor[T.CID3948]": 0.0,
+      "donor[T.CID3963]": 0.0,
+      "donor[T.CID4066]": 0.0,
+      "donor[T.CID4067]": 0.0,
+      "donor[T.CID4290A]": 0.0,
+      "donor[T.CID4463]": 0.0,
+      "donor[T.CID44971]": 0.0,
+      "donor[T.CID4513]": 0.0,
+      "donor[T.CID45171]": 0.0,
+      "donor[T.CID4523]": 0.0,
+      "donor[T.CID4530N]": 0.0,
+      "status[T.Detected]": 1.0
+    },
+    "diagnostics": {
+      "size_factors_all_finite_positive": true,
+      "size_factor_min": 0.15967672679903816,
+      "size_factor_max": 3.485950792094013,
+      "lfc_converged_gene_count": 13748,
+      "lfc_nonconverged_gene_count": 0,
+      "cook_replaced_gene_count": 0,
+      "cook_filtered_test_pvalue_count": 0,
+      "result_pvalue_na_count": 0,
+      "result_padj_na_count": 0
+    }
+  },
+  "tested_gene_count": 13748,
+  "genes_fdr_below_0_05": 0,
+  "top_nominal_results_with_adjusted_p_values": [
+    {
+      "gene": "HIST1H4C",
+      "baseMean": 248.47594296639633,
+      "log2FoldChange": 0.39653772795135744,
+      "lfcSE": 0.10727572481331046,
+      "stat": 3.6964348517937604,
+      "pvalue": 0.00021864833442638128,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "B2M",
+      "baseMean": 7128.527727867513,
+      "log2FoldChange": 0.16519910179917396,
+      "lfcSE": 0.04599917275193614,
+      "stat": 3.5913494073047345,
+      "pvalue": 0.00032897024360909724,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "RBKS",
+      "baseMean": 30.570424789037116,
+      "log2FoldChange": -0.5082328482398945,
+      "lfcSE": 0.14305532365047358,
+      "stat": -3.552701397409421,
+      "pvalue": 0.0003812970173447532,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "RPL7",
+      "baseMean": 4206.694972837367,
+      "log2FoldChange": -0.08572921222818398,
+      "lfcSE": 0.025114273801511888,
+      "stat": -3.41356524603244,
+      "pvalue": 0.0006411880353344656,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "HSPA5",
+      "baseMean": 851.4362318868654,
+      "log2FoldChange": -0.18230405790784585,
+      "lfcSE": 0.0544497918032791,
+      "stat": -3.348113039008297,
+      "pvalue": 0.0008136381732806215,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "LRG1",
+      "baseMean": 32.27795083621606,
+      "log2FoldChange": 0.4895728732063912,
+      "lfcSE": 0.14846523501556777,
+      "stat": 3.297559008713761,
+      "pvalue": 0.0009752917896444415,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "RBX1",
+      "baseMean": 501.9967240604839,
+      "log2FoldChange": 0.12380762005255785,
+      "lfcSE": 0.037929895310381156,
+      "stat": 3.264117104448547,
+      "pvalue": 0.001098057702621128,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "PML",
+      "baseMean": 42.575483806041696,
+      "log2FoldChange": 0.40876704550350756,
+      "lfcSE": 0.12532472435495895,
+      "stat": 3.261663232114926,
+      "pvalue": 0.0011076064267127657,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "LNX1",
+      "baseMean": 26.86305761288554,
+      "log2FoldChange": 0.4437994564185447,
+      "lfcSE": 0.13704000135596783,
+      "stat": 3.238466520923002,
+      "pvalue": 0.0012017412432833016,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "TFF3",
+      "baseMean": 898.958729478487,
+      "log2FoldChange": 0.6000428259604026,
+      "lfcSE": 0.18594249048403572,
+      "stat": 3.227034468552092,
+      "pvalue": 0.0012508039166989405,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "RPS27L",
+      "baseMean": 587.3323463132389,
+      "log2FoldChange": 0.13888858206979304,
+      "lfcSE": 0.04402173043463312,
+      "stat": 3.155000512213521,
+      "pvalue": 0.0016049782359571546,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "PXDNL",
+      "baseMean": 9.75021010564571,
+      "log2FoldChange": -1.4255583925194084,
+      "lfcSE": 0.45270552186774554,
+      "stat": -3.148975048145921,
+      "pvalue": 0.0016384418419394618,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "CLEC3A",
+      "baseMean": 575.4013251657084,
+      "log2FoldChange": 0.6855670339238009,
+      "lfcSE": 0.21819448186505758,
+      "stat": 3.1419998712331783,
+      "pvalue": 0.0016779810966325878,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "IPPK",
+      "baseMean": 21.948227696000718,
+      "log2FoldChange": -0.4323718367273964,
+      "lfcSE": 0.13878559307078375,
+      "stat": -3.1153942362509994,
+      "pvalue": 0.0018369921197492049,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "SRPRA",
+      "baseMean": 119.4179903154673,
+      "log2FoldChange": -0.21935686746515232,
+      "lfcSE": 0.07042361857281192,
+      "stat": -3.114819600449192,
+      "pvalue": 0.001840574400442338,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "MIS18BP1",
+      "baseMean": 52.27719551642294,
+      "log2FoldChange": 0.3118488959620058,
+      "lfcSE": 0.10054225304797768,
+      "stat": 3.1016700591859117,
+      "pvalue": 0.0019243230660412392,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "ZNF629",
+      "baseMean": 14.258264755255468,
+      "log2FoldChange": 0.5570202510152021,
+      "lfcSE": 0.18121386587609212,
+      "stat": 3.0738279784620546,
+      "pvalue": 0.0021133125016791583,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "FAM96A",
+      "baseMean": 231.570986386698,
+      "log2FoldChange": 0.1602714492320033,
+      "lfcSE": 0.052261892578170335,
+      "stat": 3.066698148986443,
+      "pvalue": 0.0021643730143282073,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "HMGN2",
+      "baseMean": 1116.5822279419035,
+      "log2FoldChange": 0.16142538414479016,
+      "lfcSE": 0.052817229596986884,
+      "stat": 3.056301615524324,
+      "pvalue": 0.002240857146683881,
+      "padj": 0.9998180063065493
+    },
+    {
+      "gene": "XXbac-BPGBPG55C20.2",
+      "baseMean": 6.878525206677896,
+      "log2FoldChange": -0.7686957370155317,
+      "lfcSE": 0.25276898646420976,
+      "stat": -3.041099890331575,
+      "pvalue": 0.0023571561595673056,
+      "padj": 0.9998180063065493
+    }
+  ],
+  "outputs": {
+    "all_gene_results": "wu_hoxb7_paired_pseudobulk_de_results_all_genes.csv",
+    "fdr_0_05_results": "wu_hoxb7_paired_pseudobulk_de_results_fdr05.csv",
+    "raw_counts": "wu_hoxb7_paired_pseudobulk_de_raw_counts_filtered.csv",
+    "sample_metadata": "wu_hoxb7_paired_pseudobulk_de_sample_metadata.csv",
+    "model_diagnostics": "wu_hoxb7_paired_pseudobulk_de_model_diagnostics.csv",
+    "donor_state_cell_counts": "wu_hoxb7_paired_pseudobulk_de_donor_state_cell_counts.csv",
+    "volcano_plot": "wu_hoxb7_paired_pseudobulk_de_volcano.png",
+    "top_gene_plot": "wu_hoxb7_paired_pseudobulk_de_top_genes.png"
+  },
+  "limitations": [
+    "Exploratory paired analysis with 12 donor biological replicates.",
+    "Association with HOXB7 detection is not a causal effect.",
+    "The strict matched-cell subset retains a minority of undetected cells.",
+    "Subtype is nested within donor and therefore is not separately estimated in the donor-blocked model."
+  ]
+}

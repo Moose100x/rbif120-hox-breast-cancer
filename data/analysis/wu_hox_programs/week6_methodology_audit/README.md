@@ -56,6 +56,8 @@ Both full-cohort CAMERA baselines reproduced to floating-point precision. Fixed-
 
 Run from the RBIF 120 project root using the existing Python environment and R with `fgsea`, `BiocParallel`, `edgeR`, and `limma`.
 
+Rebuild the filtered HOXB7 pseudobulk count matrix locally from the original Wu data and saved matches before running the R and leave-one-donor-out steps. The published result tables and audit inputs retain the original p-values and corrected comparisons.
+
 ```powershell
 & .\.venv\Scripts\python.exe -B week6_methodology_audit.py
 Rscript week6_pathway_audit.R

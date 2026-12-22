@@ -1,0 +1,12 @@
+# Preserve the input byte hashes recorded in the Week 6 audit.
+wu_hox_continuous_association_results.csv -text
+wu_hox_donor_module_scores.csv -text
+wu_hox_donor_pseudobulk.csv -text
+wu_hox_high_low_results.csv -text
+wu_hox_program_analysis.json -text
+wu_hoxb7_paired_pseudobulk_camera_estimated_correlation_sensitivity.csv -text
+wu_hoxb7_paired_pseudobulk_camera_results.csv -text
+wu_hoxb7_paired_pseudobulk_de_results_all_genes.csv -text
+wu_hoxb7_paired_pseudobulk_de_sample_metadata.csv -text
+wu_hoxb7_paired_pseudobulk_gsea_report.json -text
+wu_hoxb7_paired_pseudobulk_gsea_results.csv -text

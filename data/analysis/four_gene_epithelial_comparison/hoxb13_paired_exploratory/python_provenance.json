@@ -1,0 +1,155 @@
+{
+  "scope": "Exploratory paired analysis of HOXB13 detection in Wu malignant epithelium.",
+  "match_file_sha256": "108bde3ac4900d7c04099f58b5c9e38e3dea96c87dbbe08a4553ca0619a20e7e",
+  "gene_set_file_sha256": "a9fde982cb98bf07b99b8e658c299a833283d0da55b5bbd5fee9b18d445cac83",
+  "pseudobulk": {
+    "selected_caliper_log2_non_hoxb13_umis": 0.05,
+    "matched_pair_count": 1731,
+    "donor_count": 9,
+    "sample_count": 18,
+    "matched_cells_per_donor": {
+      "CID4066": 94,
+      "CID4290A": 514,
+      "CID4463": 32,
+      "CID4495": 181,
+      "CID44971": 148,
+      "CID44991": 611,
+      "CID4513": 60,
+      "CID45171": 44,
+      "CID4535": 47
+    },
+    "input_gene_count_excluding_HOXB13": 29732,
+    "filtered_gene_count": 13219,
+    "count_filter": ">=10 counts in >=3 pseudobulk samples",
+    "epithelial_state_strata_per_donor": {
+      "CID4066": 2,
+      "CID4290A": 5,
+      "CID4463": 2,
+      "CID4495": 2,
+      "CID44971": 2,
+      "CID44991": 5,
+      "CID4513": 2,
+      "CID45171": 2,
+      "CID4535": 2
+    }
+  },
+  "de": {
+    "software": {
+      "pydeseq2": "0.5.4"
+    },
+    "design": "~ donor + status",
+    "contrast": "Detected versus Undetected",
+    "normalization": "PyDESeq2 median-of-ratios poscounts size factors",
+    "multiple_testing": "Benjamini-Hochberg adjustment with independent filtering as implemented by PyDESeq2; Cook's filtering enabled.",
+    "effect_size": "PyDESeq2 log2 fold change, Detected / Undetected",
+    "design_matrix_columns": [
+      "Intercept",
+      "donor[T.CID4290A]",
+      "donor[T.CID4463]",
+      "donor[T.CID4495]",
+      "donor[T.CID44971]",
+      "donor[T.CID44991]",
+      "donor[T.CID4513]",
+      "donor[T.CID45171]",
+      "donor[T.CID4535]",
+      "status[T.Detected]"
+    ],
+    "contrast_vector": {
+      "Intercept": 0.0,
+      "donor[T.CID4290A]": 0.0,
+      "donor[T.CID4463]": 0.0,
+      "donor[T.CID4495]": 0.0,
+      "donor[T.CID44971]": 0.0,
+      "donor[T.CID44991]": 0.0,
+      "donor[T.CID4513]": 0.0,
+      "donor[T.CID45171]": 0.0,
+      "donor[T.CID4535]": 0.0,
+      "status[T.Detected]": 1.0
+    },
+    "diagnostics": {
+      "size_factors_all_finite_positive": true,
+      "size_factor_min": 0.28119980305422876,
+      "size_factor_max": 4.167668368433563,
+      "lfc_converged_gene_count": 13219,
+      "lfc_nonconverged_gene_count": 0,
+      "cook_replaced_gene_count": 0,
+      "cook_filtered_test_pvalue_count": 0,
+      "result_pvalue_na_count": 0,
+      "result_padj_na_count": 0
+    }
+  },
+  "genes_with_p_value": 13219,
+  "genes_with_bh_q": 13219,
+  "genes_bh_q_lt_0_05": 0,
+  "gsea": {
+    "software": {
+      "python": "3.12.10",
+      "implementation": "Project-local weighted preranked GSEA"
+    },
+    "rank_metric": "Signed PyDESeq2 Wald statistic, Detected versus Undetected.",
+    "universe_gene_count": 13219,
+    "ranked_gene_count": 13219,
+    "gene_set_count": 10,
+    "gene_set_names": [
+      "HALLMARK_FATTY_ACID_METABOLISM",
+      "HALLMARK_CHOLESTEROL_HOMEOSTASIS",
+      "REACTOME_PHOSPHOLIPID_METABOLISM",
+      "REACTOME_MEMBRANE_TRAFFICKING",
+      "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+      "HALLMARK_HYPOXIA",
+      "HALLMARK_E2F_TARGETS",
+      "HALLMARK_G2M_CHECKPOINT",
+      "HALLMARK_ANGIOGENESIS",
+      "REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION"
+    ],
+    "permutations_per_gene_set": 10000,
+    "random_seed": 20261121,
+    "weight_exponent": 1,
+    "permutation_scheme": "Random gene-set permutations sampled without replacement from the tested-gene universe, preserving each mapped gene-set size.",
+    "nominal_p_value": "(same-direction tail count + 1) / (same-direction null count + 1)",
+    "normalization": "Observed ES divided by the mean random-set ES in the same direction.",
+    "multiple_testing": "Benjamini-Hochberg adjustment across the 10 prespecified project gene sets.",
+    "gene_sets": {
+      "HALLMARK_FATTY_ACID_METABOLISM": {
+        "source_gene_count": 158,
+        "mapped_gene_count": 130
+      },
+      "HALLMARK_CHOLESTEROL_HOMEOSTASIS": {
+        "source_gene_count": 74,
+        "mapped_gene_count": 68
+      },
+      "REACTOME_PHOSPHOLIPID_METABOLISM": {
+        "source_gene_count": 212,
+        "mapped_gene_count": 158
+      },
+      "REACTOME_MEMBRANE_TRAFFICKING": {
+        "source_gene_count": 630,
+        "mapped_gene_count": 536
+      },
+      "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION": {
+        "source_gene_count": 200,
+        "mapped_gene_count": 156
+      },
+      "HALLMARK_HYPOXIA": {
+        "source_gene_count": 200,
+        "mapped_gene_count": 165
+      },
+      "HALLMARK_E2F_TARGETS": {
+        "source_gene_count": 200,
+        "mapped_gene_count": 192
+      },
+      "HALLMARK_G2M_CHECKPOINT": {
+        "source_gene_count": 200,
+        "mapped_gene_count": 185
+      },
+      "HALLMARK_ANGIOGENESIS": {
+        "source_gene_count": 36,
+        "mapped_gene_count": 27
+      },
+      "REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION": {
+        "source_gene_count": 321,
+        "mapped_gene_count": 188
+      }
+    }
+  }
+}

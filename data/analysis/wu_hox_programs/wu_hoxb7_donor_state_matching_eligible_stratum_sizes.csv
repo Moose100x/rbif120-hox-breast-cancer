@@ -1,0 +1,54 @@
+donor_id,subtype,epithelial_state,detected_cells,undetected_cells,both_arms_present
+CID3921,HER2+,Cancer Cycling,28,36,True
+CID3921,HER2+,Cancer Her2 SC,126,251,True
+CID3948,ER+,Cancer Cycling,0,13,False
+CID3948,ER+,Cancer LumA SC,45,149,True
+CID3948,ER+,Cancer LumB SC,11,43,True
+CID3963,TNBC,Cancer Basal SC,31,151,True
+CID3963,TNBC,Cancer Cycling,5,24,True
+CID3963,TNBC,Cancer Her2 SC,0,2,False
+CID3963,TNBC,Cancer LumA SC,0,8,False
+CID3963,TNBC,Cancer LumB SC,0,1,False
+CID4066,HER2+,Cancer Basal SC,0,2,False
+CID4066,HER2+,Cancer Cycling,72,40,True
+CID4066,HER2+,Cancer Her2 SC,244,149,True
+CID4066,HER2+,Cancer LumA SC,5,3,True
+CID4066,HER2+,Cancer LumB SC,2,4,True
+CID4067,ER+,Cancer Basal SC,0,1,False
+CID4067,ER+,Cancer Cycling,11,106,True
+CID4067,ER+,Cancer Her2 SC,0,6,False
+CID4067,ER+,Cancer LumA SC,114,1713,True
+CID4067,ER+,Cancer LumB SC,11,390,True
+CID4290A,ER+,Cancer Basal SC,6,40,True
+CID4290A,ER+,Cancer Cycling,21,99,True
+CID4290A,ER+,Cancer Her2 SC,30,250,True
+CID4290A,ER+,Cancer LumA SC,397,3156,True
+CID4290A,ER+,Cancer LumB SC,1,53,True
+CID4463,ER+,Cancer Basal SC,0,3,False
+CID4463,ER+,Cancer Cycling,14,33,True
+CID4463,ER+,Cancer Her2 SC,0,2,False
+CID4463,ER+,Cancer LumA SC,61,521,True
+CID4463,ER+,Cancer LumB SC,6,19,True
+CID44971,TNBC,Cancer Basal SC,58,588,True
+CID44971,TNBC,Cancer Cycling,21,225,True
+CID44971,TNBC,Cancer Her2 SC,0,1,False
+CID44971,TNBC,Cancer LumB SC,0,1,False
+CID4513,TNBC,Cancer Basal SC,196,306,True
+CID4513,TNBC,Cancer Cycling,239,261,True
+CID4513,TNBC,Cancer Her2 SC,0,31,False
+CID4513,TNBC,Cancer LumA SC,0,14,False
+CID4513,TNBC,Cancer LumB SC,2,9,True
+CID45171,HER2+,Cancer Basal SC,0,1,False
+CID45171,HER2+,Cancer Cycling,81,155,True
+CID45171,HER2+,Cancer Her2 SC,182,385,True
+CID45171,HER2+,Cancer LumB SC,1,8,True
+CID4523,TNBC,Cancer Basal SC,88,457,True
+CID4523,TNBC,Cancer Cycling,87,444,True
+CID4523,TNBC,Cancer Her2 SC,4,63,True
+CID4523,TNBC,Cancer LumA SC,1,1,True
+CID4523,TNBC,Cancer LumB SC,1,21,True
+CID4530N,ER+,Cancer Basal SC,25,46,True
+CID4530N,ER+,Cancer Cycling,2,13,True
+CID4530N,ER+,Cancer Her2 SC,3,30,True
+CID4530N,ER+,Cancer LumA SC,520,625,True
+CID4530N,ER+,Cancer LumB SC,131,320,True

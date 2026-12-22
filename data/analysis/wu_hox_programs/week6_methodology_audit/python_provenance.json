@@ -1,0 +1,31 @@
+{
+  "source_sha256": {
+    "wu_hox_continuous_association_results.csv": "9617d404f7dd7ac7e700d50c4a49164446a87515a8fb6b10f851d998aa352113",
+    "wu_hox_donor_module_scores.csv": "82cdf85606194fd9286c2cdd74eb57ffcc8216291cc759cd0971c39ce8d492e0",
+    "wu_hox_donor_pseudobulk.csv": "56d173b93c71b0863513a3960f72f5c457c4a6c24525e75100783e74ce784a9e",
+    "wu_hox_high_low_results.csv": "07f54b8a8d6460250801bef20de4da4aa1713f8cf03cdbc8d75985de53daa702",
+    "wu_hox_program_analysis.json": "4cbe9efa0d1294ca55791fd60ee86b399094ff72454835de7265d348d20b0f2f",
+    "wu_hoxb7_paired_pseudobulk_camera_estimated_correlation_sensitivity.csv": "96f13a77f8baa9b67b0308ab6452e573cb2850834aa52a661f537c9dd5846bcd",
+    "wu_hoxb7_paired_pseudobulk_camera_results.csv": "1979c0a1933847c72c770bd34c114e681d0f7b156a9c6a665dde66adaa43bffa",
+    "wu_hoxb7_paired_pseudobulk_de_raw_counts_filtered.csv": "027f70a1502d069a7c7e07b15b25a9793a14a44e67ca41aba3da725a8427a0d6",
+    "wu_hoxb7_paired_pseudobulk_de_results_all_genes.csv": "4c8dcc789fe08e255afca50324381086e2135714baeaac15bb95446cd616acb8",
+    "wu_hoxb7_paired_pseudobulk_de_sample_metadata.csv": "930c7ed35a3c53177b8ae4a56b46f1950eb8bf3d8d796d00897ce08582491299",
+    "wu_hoxb7_paired_pseudobulk_gsea_report.json": "188b0df78576e29288e80f5226f8565bf8de6321a663674b3f578d4dda044dfc",
+    "wu_hoxb7_paired_pseudobulk_gsea_results.csv": "b11568a86797f9bab9175b97cdfb50f4e22d0f3722a3678486df8e26be5d9b6e",
+    "wu_hox_programs_msigdb_2026.2.Hs.gmt": "a9fde982cb98bf07b99b8e658c299a833283d0da55b5bbd5fee9b18d445cac83"
+  },
+  "software": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "pydeseq2": "0.5.4"
+  },
+  "gsea": {
+    "permutations": 10000,
+    "seed": 20261121,
+    "ranked_genes": 13748,
+    "genes_in_exact_ties": 0,
+    "score_note": "NES and ES are unchanged by the denominator correction."
+  }
+}

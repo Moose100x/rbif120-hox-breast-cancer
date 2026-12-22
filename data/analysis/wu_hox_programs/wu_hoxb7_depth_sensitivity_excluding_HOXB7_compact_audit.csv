@@ -1,0 +1,6 @@
+caliper_log2_umis,maximum_umi_ratio_within_pair,donors_with_at_least_20_matched_pairs,median_retained_detected_cells_per_donor,minimum_retained_detected_cells_per_donor,median_retained_undetected_cells_per_donor,minimum_retained_undetected_cells_per_donor,detected_cell_retention_percent,undetected_cell_retention_percent,cells_reused_within_tolerance,cells_reused_across_tolerances,median_donor_median_total_umi_difference,median_donor_median_abs_total_umi_difference,median_detected_genes_difference_detected_minus_undetected,median_donor_median_abs_detected_genes_difference,median_donor_median_non_hoxb7_detected_genes_difference,median_donor_median_abs_non_hoxb7_detected_genes_difference
+0.05,1.0352649238413776,12,136.0,31,136.0,31,78.806798473812,20.154351104408764,False,True,281.0,338.0,40.5,211.5,39.5,212.5
+0.1,1.0717734625362931,12,137.5,33,137.5,33,80.09018383628165,20.48256897010556,False,True,711.5,800.5,73.75,252.25,72.75,251.75
+0.25,1.189207115002721,12,145.0,36,145.0,36,83.0385015608741,21.236582985895502,False,True,2108.25,2258.25,228.0,302.75,227.0,301.75
+0.5,1.4142135623730951,12,155.5,36,155.5,36,86.68054110301769,22.168012064224254,False,True,4443.75,4494.75,517.5,525.0,516.5,524.0
+1.0,2.0,12,164.5,36,164.5,36,90.21852237252861,23.072828883172182,False,True,7703.25,7703.25,1025.5,1025.5,1024.5,1024.5

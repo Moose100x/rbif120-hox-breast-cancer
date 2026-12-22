@@ -7,6 +7,16 @@ single-cell datasets, validates available cell-level QC metrics and published
 cutoffs, and evaluates the Reed metric discrepancy with a separate sensitivity
 mask. The source expression matrices are not modified.
 
+## Final report analyses
+
+- [Final figures and tables (PDF)](data/analysis/four_gene_epithelial_comparison/RBIF%20120%20Four-Gene%20Epithelial%20Comparison.pdf) — seven main presentation figures and six backup pages.
+- [Four-gene epithelial comparison and matching feasibility](data/analysis/four_gene_epithelial_comparison/README.md) — paired Wu expression comparison, Reed reference, HOXB7 donor composition, and matched-cell coverage.
+- [Paired HOXB13 exploratory analysis](data/analysis/four_gene_epithelial_comparison/hoxb13_paired_exploratory/README.md) — donor-blocked differential expression, corrected GSEA, fgsea and both CAMERA fits.
+- [HOXB7 methodology and donor-omission audit](data/analysis/wu_hox_programs/week6_methodology_audit/README.md) — corrected enrichment, HOXB9 hypoxia self-overlap correction, and sensitivity results.
+- [Original 18-test microenvironment screen](data/analysis/question2_microenvironment/README.md) and [expanded 1,570-test screen](data/analysis/question2_expanded/README.md) — separate exploratory testing families.
+
+The figures and analysis summaries use saved results. Reproducing the statistical fits requires the original input datasets and locally regenerated pseudobulk count matrices. The presentation PDFs include final layout and ordering edits.
+
 ## Data
 
 Large source datasets and downloaded papers are intentionally not included.

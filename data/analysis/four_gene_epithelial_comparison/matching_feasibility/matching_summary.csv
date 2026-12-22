@@ -1,0 +1,5 @@
+gene,caliper_log2_non_predictor_umis,donors_with_20_cells_per_arm_before_matching,donors_with_any_matched_pairs,donors_with_at_least_20_matched_pairs,matched_cell_pairs,median_pairs_among_matched_donors
+HOXB7,0.05,12,12,12,2164,128.5
+HOXB9,0.05,3,3,3,166,46.0
+HOXB13,0.05,9,9,9,1731,94.0
+HOXD3,0.05,1,1,1,30,30.0
