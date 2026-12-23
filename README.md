@@ -243,4 +243,4 @@ preranked GSEA and full-data CAMERA pathway results.
 
 ## Contributors
 
-- OpenAI Codex (AI-assisted methodological review, reproducibility checks, analysis scripts, figures, and repository finalization).
+- [OpenAI Codex](https://github.com/codex) (AI-assisted methodological review, reproducibility checks, analysis scripts, figures, and repository finalization).
